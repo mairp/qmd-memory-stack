@@ -72,11 +72,25 @@ short query is tiny work — dominated by the per-call cost of loading the model
 
 Post-GPU, `deep` (~6s) and `query` (~5.7s) landed at nearly the same time — both bottlenecked on
 **loading models into VRAM per process**, not on search. qmd spawns a fresh process per query, so that
-cost is paid every time. The fix is to keep models **warm** in a persistent process (the MCP server, or
-`qmd mcp --http --daemon`), which should drop warm repeat queries to ~sub-second–2s. This connects to
-the RAM model (see [GPU-VULKAN.md](GPU-VULKAN.md)): warm = ~2.4 GB resident while up; cold = 0 idle but
-you pay the load each call. With GPU present, `claude-recall.sh -m deep` upgrades to full-hybrid quality
-(same ~6s cold), gated by the `.gpu` flag.
+cost is paid every time. The fix is to keep models **warm** in a persistent process.
+
+**Measured** — driving the registered `qmd` MCP server (one process) over stdio with three consecutive
+vector queries:
+
+| Query | Latency |
+|-------|---------|
+| #1 (cold — loads model into the process) | **4.04s** |
+| #2 (warm) | **0.23s** |
+| #3 (warm) | **0.27s** |
+
+So the MCP server **is warm**: ~0.25s repeat queries, ~16× faster than the cold per-call CLI. The
+optimization therefore needs **no extra infrastructure** — just route on-demand deep/semantic recall
+through the `qmd` MCP tools (warm within a session) rather than spawning `claude-recall.sh` fresh each
+time. A standalone `qmd mcp --http --daemon` would only add cross-session warmth / sharing with OpenClaw
+and a process to supervise; skipped as unnecessary here. This connects to the RAM model (see
+[GPU-VULKAN.md](GPU-VULKAN.md)): warm = ~2.4 GB resident while the process lives; cold = 0 idle but you
+pay the load each call. With GPU present, `claude-recall.sh -m deep` also upgrades to full-hybrid
+quality (gated by the `.gpu` flag).
 
 ## 7. RAM allocation is on-demand, not fixed
 
