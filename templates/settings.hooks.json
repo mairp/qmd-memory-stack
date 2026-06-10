@@ -1,0 +1,24 @@
+{
+  "UserPromptSubmit": [
+    {
+      "hooks": [
+        { "type": "command", "timeout": 10, "command": "@@PREFIX@@/hook-userpromptsubmit.sh" }
+      ]
+    }
+  ],
+  "SessionStart": [
+    {
+      "hooks": [
+        { "type": "command", "command": "@@PREFIX@@/hook-sessionstart.sh" }
+      ]
+    }
+  ],
+  "PostToolUse": [
+    {
+      "matcher": "Write|Edit",
+      "hooks": [
+        { "type": "command", "command": "@@PREFIX@@/hook-posttooluse.sh" }
+      ]
+    }
+  ]
+}

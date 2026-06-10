@@ -1,0 +1,11 @@
+# local env / secrets — never commit
+.env
+*.bak-qmdstack
+# test artifacts
+/tmp-*
+*.log
+# qmd runtime (should never be inside the repo, but guard anyway)
+xdg-cache/
+xdg-config/
+.reindex.lock
+.gpu

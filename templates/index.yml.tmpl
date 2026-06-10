@@ -1,0 +1,16 @@
+# qmd index config for the Claude Code memory stack.
+# Installer fills @@MEMORY_DIR@@ (Claude auto-memory dir) and @@OPENCLAW_WS@@ (OpenClaw workspace).
+# The openclaw-* collections are READ-ONLY shares (one-way): this is a separate sqlite that only
+# ever reads OpenClaw's files. Remove them if OpenClaw is not present (installer drops them).
+collections:
+  claude-memory-root:
+    path: @@MEMORY_DIR@@
+    pattern: MEMORY.md
+  claude-memory-dir:
+    path: @@MEMORY_DIR@@
+    pattern: "**/*.md"
+@@OPENCLAW_COLLECTIONS@@
+models:
+  embed: @@MODEL_EMBED@@
+  generate: @@MODEL_GENERATE@@
+  rerank: @@MODEL_RERANK@@
