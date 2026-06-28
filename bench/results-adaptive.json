@@ -1,0 +1,1810 @@
+{
+  "fixture": "/root/qmd-memory-stack/bench/fixture.json",
+  "configs": [
+    {
+      "config": {
+        "name": "lex-only",
+        "floor_lex": 999,
+        "floor_vec": 999,
+        "max_stages": 1
+      },
+      "per_query": [
+        {
+          "id": "exact-yangsuite",
+          "type": "exact",
+          "tier_reached": "bm25",
+          "latency_ms": 2.6359999775886536,
+          "top_score": 0.9649831666280559,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "exact-firewall",
+          "type": "exact",
+          "tier_reached": "bm25",
+          "latency_ms": 0.5570000112056732,
+          "top_score": 0,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "exact-fleet",
+          "type": "exact",
+          "tier_reached": "bm25",
+          "latency_ms": 0.8869999945163727,
+          "top_score": 0,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "exact-kanban-ports",
+          "type": "exact",
+          "tier_reached": "bm25",
+          "latency_ms": 0.6350000202655792,
+          "top_score": 0,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "exact-shim",
+          "type": "exact",
+          "tier_reached": "bm25",
+          "latency_ms": 1.3129999935626984,
+          "top_score": 0.9297740968831723,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "semantic-pipe",
+          "type": "semantic",
+          "tier_reached": "bm25",
+          "latency_ms": 0.9000000059604645,
+          "top_score": 0,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "semantic-commit",
+          "type": "semantic",
+          "tier_reached": "bm25",
+          "latency_ms": 1.8729999959468842,
+          "top_score": 0.9652697858622901,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "semantic-observability",
+          "type": "semantic",
+          "tier_reached": "bm25",
+          "latency_ms": 0.8919999897480011,
+          "top_score": 0,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "semantic-approval",
+          "type": "semantic",
+          "tier_reached": "bm25",
+          "latency_ms": 1.2170000076293945,
+          "top_score": 0,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "semantic-chatbot",
+          "type": "semantic",
+          "tier_reached": "bm25",
+          "latency_ms": 0.5979999899864197,
+          "top_score": 0,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "semantic-linkedin",
+          "type": "semantic",
+          "tier_reached": "bm25",
+          "latency_ms": 1.3289999961853027,
+          "top_score": 0.9393804066803895,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "semantic-embeddings",
+          "type": "semantic",
+          "tier_reached": "bm25",
+          "latency_ms": 1.2150000035762787,
+          "top_score": 0.8962615506772306,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "semantic-dualboot",
+          "type": "semantic",
+          "tier_reached": "bm25",
+          "latency_ms": 1.0190000236034393,
+          "top_score": 0,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "topical-compass",
+          "type": "topical",
+          "tier_reached": "bm25",
+          "latency_ms": 0.7549999952316284,
+          "top_score": 0.9135893529534209,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "topical-kanban",
+          "type": "topical",
+          "tier_reached": "bm25",
+          "latency_ms": 0.6190000176429749,
+          "top_score": 0,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "topical-openclaw-agents",
+          "type": "topical",
+          "tier_reached": "bm25",
+          "latency_ms": 1.1650000214576721,
+          "top_score": 0.9550379430679186,
+          "recall_at_3": 0.5,
+          "mrr": 1,
+          "f1": 0.5,
+          "hit": true
+        },
+        {
+          "id": "topical-arc-gpu",
+          "type": "topical",
+          "tier_reached": "bm25",
+          "latency_ms": 0.7269999980926514,
+          "top_score": 0,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "topical-public-repos",
+          "type": "topical",
+          "tier_reached": "bm25",
+          "latency_ms": 0.45100000500679016,
+          "top_score": 0,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "alias-twin",
+          "type": "alias",
+          "tier_reached": "bm25",
+          "latency_ms": 0.585999995470047,
+          "top_score": 0.938005073069614,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "alias-relay",
+          "type": "alias",
+          "tier_reached": "bm25",
+          "latency_ms": 0.6210000216960907,
+          "top_score": 0,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "alias-duby",
+          "type": "alias",
+          "tier_reached": "bm25",
+          "latency_ms": 0.8849999904632568,
+          "top_score": 0.9473612821488808,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "alias-repos",
+          "type": "alias",
+          "tier_reached": "bm25",
+          "latency_ms": 0.3709999918937683,
+          "top_score": 0,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "alias-portfolio",
+          "type": "alias",
+          "tier_reached": "bm25",
+          "latency_ms": 0.7159999907016754,
+          "top_score": 0,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "cross-whatsapp",
+          "type": "cross-domain",
+          "tier_reached": "bm25",
+          "latency_ms": 0.785999983549118,
+          "top_score": 0,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "cross-setup",
+          "type": "cross-domain",
+          "tier_reached": "bm25",
+          "latency_ms": 0.6739999949932098,
+          "top_score": 0,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "cross-obsidian",
+          "type": "cross-domain",
+          "tier_reached": "bm25",
+          "latency_ms": 0.6759999990463257,
+          "top_score": 0.9484476003825135,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "cross-cron",
+          "type": "cross-domain",
+          "tier_reached": "bm25",
+          "latency_ms": 1.2360000014305115,
+          "top_score": 0.9029383455983406,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "cross-promotion",
+          "type": "cross-domain",
+          "tier_reached": "bm25",
+          "latency_ms": 1.49099999666214,
+          "top_score": 0.8706061843581493,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        }
+      ],
+      "aggregate": {
+        "n": 28,
+        "quality": {
+          "recall_at_3": 0.125,
+          "mrr": 0.14285714285714285,
+          "f1": 0.125
+        },
+        "latency_mean_ms": 0.958214286182608,
+        "latency_p90_ms": 1.49099999666214,
+        "escalation_rate": 0,
+        "reached_full_rate": 0,
+        "tier_counts": {
+          "bm25": 28
+        },
+        "per_type": {
+          "exact": {
+            "n": 5,
+            "recall_at_3": 0,
+            "mrr": 0
+          },
+          "semantic": {
+            "n": 8,
+            "recall_at_3": 0.25,
+            "mrr": 0.25
+          },
+          "topical": {
+            "n": 5,
+            "recall_at_3": 0.1,
+            "mrr": 0.2
+          },
+          "alias": {
+            "n": 5,
+            "recall_at_3": 0.2,
+            "mrr": 0.2
+          },
+          "cross-domain": {
+            "n": 5,
+            "recall_at_3": 0,
+            "mrr": 0
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "name": "wrapper-default",
+        "floor_lex": 0.1,
+        "floor_vec": 0.15,
+        "max_stages": 3
+      },
+      "per_query": [
+        {
+          "id": "exact-yangsuite",
+          "type": "exact",
+          "tier_reached": "bm25",
+          "latency_ms": 2.6359999775886536,
+          "top_score": 0.9649831666280559,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "exact-firewall",
+          "type": "exact",
+          "tier_reached": "vector",
+          "latency_ms": 139.34600001573563,
+          "top_score": 0.9054752066731453,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "exact-fleet",
+          "type": "exact",
+          "tier_reached": "vector",
+          "latency_ms": 162.99999997019768,
+          "top_score": 0.6904943287372589,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "exact-kanban-ports",
+          "type": "exact",
+          "tier_reached": "vector",
+          "latency_ms": 170.15299999713898,
+          "top_score": 0.7506362795829773,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "exact-shim",
+          "type": "exact",
+          "tier_reached": "bm25",
+          "latency_ms": 1.3129999935626984,
+          "top_score": 0.9297740968831723,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "semantic-pipe",
+          "type": "semantic",
+          "tier_reached": "vector",
+          "latency_ms": 152.62900000810623,
+          "top_score": 0.5458530783653259,
+          "recall_at_3": 0,
+          "mrr": 0.2,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "semantic-commit",
+          "type": "semantic",
+          "tier_reached": "bm25",
+          "latency_ms": 1.8729999959468842,
+          "top_score": 0.9652697858622901,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "semantic-observability",
+          "type": "semantic",
+          "tier_reached": "vector",
+          "latency_ms": 118.09000000357628,
+          "top_score": 0.5789526104927063,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "semantic-approval",
+          "type": "semantic",
+          "tier_reached": "vector",
+          "latency_ms": 94.86200001835823,
+          "top_score": 0.617760181427002,
+          "recall_at_3": 0,
+          "mrr": 0.14285714285714285,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "semantic-chatbot",
+          "type": "semantic",
+          "tier_reached": "vector",
+          "latency_ms": 87.28400000929832,
+          "top_score": 0.5643901526927948,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "semantic-linkedin",
+          "type": "semantic",
+          "tier_reached": "bm25",
+          "latency_ms": 1.3289999961853027,
+          "top_score": 0.9393804066803895,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "semantic-embeddings",
+          "type": "semantic",
+          "tier_reached": "bm25",
+          "latency_ms": 1.2150000035762787,
+          "top_score": 0.8962615506772306,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "semantic-dualboot",
+          "type": "semantic",
+          "tier_reached": "vector",
+          "latency_ms": 85.95700001716614,
+          "top_score": 0.6516771614551544,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "topical-compass",
+          "type": "topical",
+          "tier_reached": "bm25",
+          "latency_ms": 0.7549999952316284,
+          "top_score": 0.9135893529534209,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "topical-kanban",
+          "type": "topical",
+          "tier_reached": "vector",
+          "latency_ms": 83.48000001907349,
+          "top_score": 0.6033724546432495,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "topical-openclaw-agents",
+          "type": "topical",
+          "tier_reached": "bm25",
+          "latency_ms": 1.1650000214576721,
+          "top_score": 0.9550379430679186,
+          "recall_at_3": 0.5,
+          "mrr": 1,
+          "f1": 0.5,
+          "hit": true
+        },
+        {
+          "id": "topical-arc-gpu",
+          "type": "topical",
+          "tier_reached": "vector",
+          "latency_ms": 85.31700000166893,
+          "top_score": 0.7235914766788483,
+          "recall_at_3": 0.5,
+          "mrr": 1,
+          "f1": 0.5,
+          "hit": true
+        },
+        {
+          "id": "topical-public-repos",
+          "type": "topical",
+          "tier_reached": "vector",
+          "latency_ms": 98.41999998688698,
+          "top_score": 0.660404622554779,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "alias-twin",
+          "type": "alias",
+          "tier_reached": "bm25",
+          "latency_ms": 0.585999995470047,
+          "top_score": 0.938005073069614,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "alias-relay",
+          "type": "alias",
+          "tier_reached": "vector",
+          "latency_ms": 103.36400002241135,
+          "top_score": 0.36355477571487427,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "alias-duby",
+          "type": "alias",
+          "tier_reached": "bm25",
+          "latency_ms": 0.8849999904632568,
+          "top_score": 0.9473612821488808,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "alias-repos",
+          "type": "alias",
+          "tier_reached": "vector",
+          "latency_ms": 110.92699998617172,
+          "top_score": 0.4187447428703308,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "alias-portfolio",
+          "type": "alias",
+          "tier_reached": "vector",
+          "latency_ms": 80.57599997520447,
+          "top_score": 0.6312303245067596,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "cross-whatsapp",
+          "type": "cross-domain",
+          "tier_reached": "vector",
+          "latency_ms": 77.10299998521805,
+          "top_score": 0.7032277584075928,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "cross-setup",
+          "type": "cross-domain",
+          "tier_reached": "vector",
+          "latency_ms": 85.13400000333786,
+          "top_score": 0.7030530571937561,
+          "recall_at_3": 1,
+          "mrr": 0.5,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "cross-obsidian",
+          "type": "cross-domain",
+          "tier_reached": "bm25",
+          "latency_ms": 0.6759999990463257,
+          "top_score": 0.9484476003825135,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "cross-cron",
+          "type": "cross-domain",
+          "tier_reached": "bm25",
+          "latency_ms": 1.2360000014305115,
+          "top_score": 0.9029383455983406,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "cross-promotion",
+          "type": "cross-domain",
+          "tier_reached": "bm25",
+          "latency_ms": 1.49099999666214,
+          "top_score": 0.8706061843581493,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        }
+      ],
+      "aggregate": {
+        "n": 28,
+        "quality": {
+          "recall_at_3": 0.6071428571428571,
+          "mrr": 0.6372448979591836,
+          "f1": 0.5714285714285714
+        },
+        "latency_mean_ms": 62.52864285664899,
+        "latency_p90_ms": 152.62900000810623,
+        "escalation_rate": 0.5714285714285714,
+        "reached_full_rate": 0,
+        "tier_counts": {
+          "bm25": 12,
+          "vector": 16
+        },
+        "per_type": {
+          "exact": {
+            "n": 5,
+            "recall_at_3": 0.6,
+            "mrr": 0.6
+          },
+          "semantic": {
+            "n": 8,
+            "recall_at_3": 0.625,
+            "mrr": 0.6678571428571429
+          },
+          "topical": {
+            "n": 5,
+            "recall_at_3": 0.6,
+            "mrr": 0.8
+          },
+          "alias": {
+            "n": 5,
+            "recall_at_3": 0.8,
+            "mrr": 0.8
+          },
+          "cross-domain": {
+            "n": 5,
+            "recall_at_3": 0.4,
+            "mrr": 0.3
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "name": "balanced",
+        "floor_lex": 0.2,
+        "floor_vec": 0.35,
+        "max_stages": 3
+      },
+      "per_query": [
+        {
+          "id": "exact-yangsuite",
+          "type": "exact",
+          "tier_reached": "bm25",
+          "latency_ms": 2.6359999775886536,
+          "top_score": 0.9649831666280559,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "exact-firewall",
+          "type": "exact",
+          "tier_reached": "vector",
+          "latency_ms": 139.34600001573563,
+          "top_score": 0.9054752066731453,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "exact-fleet",
+          "type": "exact",
+          "tier_reached": "vector",
+          "latency_ms": 162.99999997019768,
+          "top_score": 0.6904943287372589,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "exact-kanban-ports",
+          "type": "exact",
+          "tier_reached": "vector",
+          "latency_ms": 170.15299999713898,
+          "top_score": 0.7506362795829773,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "exact-shim",
+          "type": "exact",
+          "tier_reached": "bm25",
+          "latency_ms": 1.3129999935626984,
+          "top_score": 0.9297740968831723,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "semantic-pipe",
+          "type": "semantic",
+          "tier_reached": "vector",
+          "latency_ms": 152.62900000810623,
+          "top_score": 0.5458530783653259,
+          "recall_at_3": 0,
+          "mrr": 0.2,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "semantic-commit",
+          "type": "semantic",
+          "tier_reached": "bm25",
+          "latency_ms": 1.8729999959468842,
+          "top_score": 0.9652697858622901,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "semantic-observability",
+          "type": "semantic",
+          "tier_reached": "vector",
+          "latency_ms": 118.09000000357628,
+          "top_score": 0.5789526104927063,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "semantic-approval",
+          "type": "semantic",
+          "tier_reached": "vector",
+          "latency_ms": 94.86200001835823,
+          "top_score": 0.617760181427002,
+          "recall_at_3": 0,
+          "mrr": 0.14285714285714285,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "semantic-chatbot",
+          "type": "semantic",
+          "tier_reached": "vector",
+          "latency_ms": 87.28400000929832,
+          "top_score": 0.5643901526927948,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "semantic-linkedin",
+          "type": "semantic",
+          "tier_reached": "bm25",
+          "latency_ms": 1.3289999961853027,
+          "top_score": 0.9393804066803895,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "semantic-embeddings",
+          "type": "semantic",
+          "tier_reached": "bm25",
+          "latency_ms": 1.2150000035762787,
+          "top_score": 0.8962615506772306,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "semantic-dualboot",
+          "type": "semantic",
+          "tier_reached": "vector",
+          "latency_ms": 85.95700001716614,
+          "top_score": 0.6516771614551544,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "topical-compass",
+          "type": "topical",
+          "tier_reached": "bm25",
+          "latency_ms": 0.7549999952316284,
+          "top_score": 0.9135893529534209,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "topical-kanban",
+          "type": "topical",
+          "tier_reached": "vector",
+          "latency_ms": 83.48000001907349,
+          "top_score": 0.6033724546432495,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "topical-openclaw-agents",
+          "type": "topical",
+          "tier_reached": "bm25",
+          "latency_ms": 1.1650000214576721,
+          "top_score": 0.9550379430679186,
+          "recall_at_3": 0.5,
+          "mrr": 1,
+          "f1": 0.5,
+          "hit": true
+        },
+        {
+          "id": "topical-arc-gpu",
+          "type": "topical",
+          "tier_reached": "vector",
+          "latency_ms": 85.31700000166893,
+          "top_score": 0.7235914766788483,
+          "recall_at_3": 0.5,
+          "mrr": 1,
+          "f1": 0.5,
+          "hit": true
+        },
+        {
+          "id": "topical-public-repos",
+          "type": "topical",
+          "tier_reached": "vector",
+          "latency_ms": 98.41999998688698,
+          "top_score": 0.660404622554779,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "alias-twin",
+          "type": "alias",
+          "tier_reached": "bm25",
+          "latency_ms": 0.585999995470047,
+          "top_score": 0.938005073069614,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "alias-relay",
+          "type": "alias",
+          "tier_reached": "vector",
+          "latency_ms": 103.36400002241135,
+          "top_score": 0.36355477571487427,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "alias-duby",
+          "type": "alias",
+          "tier_reached": "bm25",
+          "latency_ms": 0.8849999904632568,
+          "top_score": 0.9473612821488808,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "alias-repos",
+          "type": "alias",
+          "tier_reached": "vector",
+          "latency_ms": 110.92699998617172,
+          "top_score": 0.4187447428703308,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "alias-portfolio",
+          "type": "alias",
+          "tier_reached": "vector",
+          "latency_ms": 80.57599997520447,
+          "top_score": 0.6312303245067596,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "cross-whatsapp",
+          "type": "cross-domain",
+          "tier_reached": "vector",
+          "latency_ms": 77.10299998521805,
+          "top_score": 0.7032277584075928,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "cross-setup",
+          "type": "cross-domain",
+          "tier_reached": "vector",
+          "latency_ms": 85.13400000333786,
+          "top_score": 0.7030530571937561,
+          "recall_at_3": 1,
+          "mrr": 0.5,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "cross-obsidian",
+          "type": "cross-domain",
+          "tier_reached": "bm25",
+          "latency_ms": 0.6759999990463257,
+          "top_score": 0.9484476003825135,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "cross-cron",
+          "type": "cross-domain",
+          "tier_reached": "bm25",
+          "latency_ms": 1.2360000014305115,
+          "top_score": 0.9029383455983406,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "cross-promotion",
+          "type": "cross-domain",
+          "tier_reached": "bm25",
+          "latency_ms": 1.49099999666214,
+          "top_score": 0.8706061843581493,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        }
+      ],
+      "aggregate": {
+        "n": 28,
+        "quality": {
+          "recall_at_3": 0.6071428571428571,
+          "mrr": 0.6372448979591836,
+          "f1": 0.5714285714285714
+        },
+        "latency_mean_ms": 62.52864285664899,
+        "latency_p90_ms": 152.62900000810623,
+        "escalation_rate": 0.5714285714285714,
+        "reached_full_rate": 0,
+        "tier_counts": {
+          "bm25": 12,
+          "vector": 16
+        },
+        "per_type": {
+          "exact": {
+            "n": 5,
+            "recall_at_3": 0.6,
+            "mrr": 0.6
+          },
+          "semantic": {
+            "n": 8,
+            "recall_at_3": 0.625,
+            "mrr": 0.6678571428571429
+          },
+          "topical": {
+            "n": 5,
+            "recall_at_3": 0.6,
+            "mrr": 0.8
+          },
+          "alias": {
+            "n": 5,
+            "recall_at_3": 0.8,
+            "mrr": 0.8
+          },
+          "cross-domain": {
+            "n": 5,
+            "recall_at_3": 0.4,
+            "mrr": 0.3
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "name": "eager-escalate",
+        "floor_lex": 0.4,
+        "floor_vec": 0.5,
+        "max_stages": 3
+      },
+      "per_query": [
+        {
+          "id": "exact-yangsuite",
+          "type": "exact",
+          "tier_reached": "bm25",
+          "latency_ms": 2.6359999775886536,
+          "top_score": 0.9649831666280559,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "exact-firewall",
+          "type": "exact",
+          "tier_reached": "vector",
+          "latency_ms": 139.34600001573563,
+          "top_score": 0.9054752066731453,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "exact-fleet",
+          "type": "exact",
+          "tier_reached": "vector",
+          "latency_ms": 162.99999997019768,
+          "top_score": 0.6904943287372589,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "exact-kanban-ports",
+          "type": "exact",
+          "tier_reached": "vector",
+          "latency_ms": 170.15299999713898,
+          "top_score": 0.7506362795829773,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "exact-shim",
+          "type": "exact",
+          "tier_reached": "bm25",
+          "latency_ms": 1.3129999935626984,
+          "top_score": 0.9297740968831723,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "semantic-pipe",
+          "type": "semantic",
+          "tier_reached": "vector",
+          "latency_ms": 152.62900000810623,
+          "top_score": 0.5458530783653259,
+          "recall_at_3": 0,
+          "mrr": 0.2,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "semantic-commit",
+          "type": "semantic",
+          "tier_reached": "bm25",
+          "latency_ms": 1.8729999959468842,
+          "top_score": 0.9652697858622901,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "semantic-observability",
+          "type": "semantic",
+          "tier_reached": "vector",
+          "latency_ms": 118.09000000357628,
+          "top_score": 0.5789526104927063,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "semantic-approval",
+          "type": "semantic",
+          "tier_reached": "vector",
+          "latency_ms": 94.86200001835823,
+          "top_score": 0.617760181427002,
+          "recall_at_3": 0,
+          "mrr": 0.14285714285714285,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "semantic-chatbot",
+          "type": "semantic",
+          "tier_reached": "vector",
+          "latency_ms": 87.28400000929832,
+          "top_score": 0.5643901526927948,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "semantic-linkedin",
+          "type": "semantic",
+          "tier_reached": "bm25",
+          "latency_ms": 1.3289999961853027,
+          "top_score": 0.9393804066803895,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "semantic-embeddings",
+          "type": "semantic",
+          "tier_reached": "bm25",
+          "latency_ms": 1.2150000035762787,
+          "top_score": 0.8962615506772306,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "semantic-dualboot",
+          "type": "semantic",
+          "tier_reached": "vector",
+          "latency_ms": 85.95700001716614,
+          "top_score": 0.6516771614551544,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "topical-compass",
+          "type": "topical",
+          "tier_reached": "bm25",
+          "latency_ms": 0.7549999952316284,
+          "top_score": 0.9135893529534209,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "topical-kanban",
+          "type": "topical",
+          "tier_reached": "vector",
+          "latency_ms": 83.48000001907349,
+          "top_score": 0.6033724546432495,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "topical-openclaw-agents",
+          "type": "topical",
+          "tier_reached": "bm25",
+          "latency_ms": 1.1650000214576721,
+          "top_score": 0.9550379430679186,
+          "recall_at_3": 0.5,
+          "mrr": 1,
+          "f1": 0.5,
+          "hit": true
+        },
+        {
+          "id": "topical-arc-gpu",
+          "type": "topical",
+          "tier_reached": "vector",
+          "latency_ms": 85.31700000166893,
+          "top_score": 0.7235914766788483,
+          "recall_at_3": 0.5,
+          "mrr": 1,
+          "f1": 0.5,
+          "hit": true
+        },
+        {
+          "id": "topical-public-repos",
+          "type": "topical",
+          "tier_reached": "vector",
+          "latency_ms": 98.41999998688698,
+          "top_score": 0.660404622554779,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "alias-twin",
+          "type": "alias",
+          "tier_reached": "bm25",
+          "latency_ms": 0.585999995470047,
+          "top_score": 0.938005073069614,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "alias-relay",
+          "type": "alias",
+          "tier_reached": "full",
+          "latency_ms": 36905.77300003171,
+          "top_score": 0.875029928455998,
+          "recall_at_3": 1,
+          "mrr": 0.5,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "alias-duby",
+          "type": "alias",
+          "tier_reached": "bm25",
+          "latency_ms": 0.8849999904632568,
+          "top_score": 0.9473612821488808,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "alias-repos",
+          "type": "alias",
+          "tier_reached": "full",
+          "latency_ms": 44211.55899998546,
+          "top_score": 0.8752402179769486,
+          "recall_at_3": 1,
+          "mrr": 0.5,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "alias-portfolio",
+          "type": "alias",
+          "tier_reached": "vector",
+          "latency_ms": 80.57599997520447,
+          "top_score": 0.6312303245067596,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "cross-whatsapp",
+          "type": "cross-domain",
+          "tier_reached": "vector",
+          "latency_ms": 77.10299998521805,
+          "top_score": 0.7032277584075928,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "cross-setup",
+          "type": "cross-domain",
+          "tier_reached": "vector",
+          "latency_ms": 85.13400000333786,
+          "top_score": 0.7030530571937561,
+          "recall_at_3": 1,
+          "mrr": 0.5,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "cross-obsidian",
+          "type": "cross-domain",
+          "tier_reached": "bm25",
+          "latency_ms": 0.6759999990463257,
+          "top_score": 0.9484476003825135,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "cross-cron",
+          "type": "cross-domain",
+          "tier_reached": "bm25",
+          "latency_ms": 1.2360000014305115,
+          "top_score": 0.9029383455983406,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "cross-promotion",
+          "type": "cross-domain",
+          "tier_reached": "bm25",
+          "latency_ms": 1.49099999666214,
+          "top_score": 0.8706061843581493,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        }
+      ],
+      "aggregate": {
+        "n": 28,
+        "quality": {
+          "recall_at_3": 0.6071428571428571,
+          "mrr": 0.6015306122448979,
+          "f1": 0.5
+        },
+        "latency_mean_ms": 2951.922964285527,
+        "latency_p90_ms": 170.15299999713898,
+        "escalation_rate": 0.5714285714285714,
+        "reached_full_rate": 0.07142857142857142,
+        "tier_counts": {
+          "bm25": 12,
+          "vector": 14,
+          "full": 2
+        },
+        "per_type": {
+          "exact": {
+            "n": 5,
+            "recall_at_3": 0.6,
+            "mrr": 0.6
+          },
+          "semantic": {
+            "n": 8,
+            "recall_at_3": 0.625,
+            "mrr": 0.6678571428571429
+          },
+          "topical": {
+            "n": 5,
+            "recall_at_3": 0.6,
+            "mrr": 0.8
+          },
+          "alias": {
+            "n": 5,
+            "recall_at_3": 0.8,
+            "mrr": 0.6
+          },
+          "cross-domain": {
+            "n": 5,
+            "recall_at_3": 0.4,
+            "mrr": 0.3
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "name": "two-stage",
+        "floor_lex": 0.2,
+        "floor_vec": 999,
+        "max_stages": 2
+      },
+      "per_query": [
+        {
+          "id": "exact-yangsuite",
+          "type": "exact",
+          "tier_reached": "bm25",
+          "latency_ms": 2.6359999775886536,
+          "top_score": 0.9649831666280559,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "exact-firewall",
+          "type": "exact",
+          "tier_reached": "vector",
+          "latency_ms": 139.34600001573563,
+          "top_score": 0.9054752066731453,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "exact-fleet",
+          "type": "exact",
+          "tier_reached": "vector",
+          "latency_ms": 162.99999997019768,
+          "top_score": 0.6904943287372589,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "exact-kanban-ports",
+          "type": "exact",
+          "tier_reached": "vector",
+          "latency_ms": 170.15299999713898,
+          "top_score": 0.7506362795829773,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "exact-shim",
+          "type": "exact",
+          "tier_reached": "bm25",
+          "latency_ms": 1.3129999935626984,
+          "top_score": 0.9297740968831723,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "semantic-pipe",
+          "type": "semantic",
+          "tier_reached": "vector",
+          "latency_ms": 152.62900000810623,
+          "top_score": 0.5458530783653259,
+          "recall_at_3": 0,
+          "mrr": 0.2,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "semantic-commit",
+          "type": "semantic",
+          "tier_reached": "bm25",
+          "latency_ms": 1.8729999959468842,
+          "top_score": 0.9652697858622901,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "semantic-observability",
+          "type": "semantic",
+          "tier_reached": "vector",
+          "latency_ms": 118.09000000357628,
+          "top_score": 0.5789526104927063,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "semantic-approval",
+          "type": "semantic",
+          "tier_reached": "vector",
+          "latency_ms": 94.86200001835823,
+          "top_score": 0.617760181427002,
+          "recall_at_3": 0,
+          "mrr": 0.14285714285714285,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "semantic-chatbot",
+          "type": "semantic",
+          "tier_reached": "vector",
+          "latency_ms": 87.28400000929832,
+          "top_score": 0.5643901526927948,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "semantic-linkedin",
+          "type": "semantic",
+          "tier_reached": "bm25",
+          "latency_ms": 1.3289999961853027,
+          "top_score": 0.9393804066803895,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "semantic-embeddings",
+          "type": "semantic",
+          "tier_reached": "bm25",
+          "latency_ms": 1.2150000035762787,
+          "top_score": 0.8962615506772306,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "semantic-dualboot",
+          "type": "semantic",
+          "tier_reached": "vector",
+          "latency_ms": 85.95700001716614,
+          "top_score": 0.6516771614551544,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "topical-compass",
+          "type": "topical",
+          "tier_reached": "bm25",
+          "latency_ms": 0.7549999952316284,
+          "top_score": 0.9135893529534209,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "topical-kanban",
+          "type": "topical",
+          "tier_reached": "vector",
+          "latency_ms": 83.48000001907349,
+          "top_score": 0.6033724546432495,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "topical-openclaw-agents",
+          "type": "topical",
+          "tier_reached": "bm25",
+          "latency_ms": 1.1650000214576721,
+          "top_score": 0.9550379430679186,
+          "recall_at_3": 0.5,
+          "mrr": 1,
+          "f1": 0.5,
+          "hit": true
+        },
+        {
+          "id": "topical-arc-gpu",
+          "type": "topical",
+          "tier_reached": "vector",
+          "latency_ms": 85.31700000166893,
+          "top_score": 0.7235914766788483,
+          "recall_at_3": 0.5,
+          "mrr": 1,
+          "f1": 0.5,
+          "hit": true
+        },
+        {
+          "id": "topical-public-repos",
+          "type": "topical",
+          "tier_reached": "vector",
+          "latency_ms": 98.41999998688698,
+          "top_score": 0.660404622554779,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "alias-twin",
+          "type": "alias",
+          "tier_reached": "bm25",
+          "latency_ms": 0.585999995470047,
+          "top_score": 0.938005073069614,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "alias-relay",
+          "type": "alias",
+          "tier_reached": "vector",
+          "latency_ms": 103.36400002241135,
+          "top_score": 0.36355477571487427,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "alias-duby",
+          "type": "alias",
+          "tier_reached": "bm25",
+          "latency_ms": 0.8849999904632568,
+          "top_score": 0.9473612821488808,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "alias-repos",
+          "type": "alias",
+          "tier_reached": "vector",
+          "latency_ms": 110.92699998617172,
+          "top_score": 0.4187447428703308,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "alias-portfolio",
+          "type": "alias",
+          "tier_reached": "vector",
+          "latency_ms": 80.57599997520447,
+          "top_score": 0.6312303245067596,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "cross-whatsapp",
+          "type": "cross-domain",
+          "tier_reached": "vector",
+          "latency_ms": 77.10299998521805,
+          "top_score": 0.7032277584075928,
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        {
+          "id": "cross-setup",
+          "type": "cross-domain",
+          "tier_reached": "vector",
+          "latency_ms": 85.13400000333786,
+          "top_score": 0.7030530571937561,
+          "recall_at_3": 1,
+          "mrr": 0.5,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "cross-obsidian",
+          "type": "cross-domain",
+          "tier_reached": "bm25",
+          "latency_ms": 0.6759999990463257,
+          "top_score": 0.9484476003825135,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "cross-cron",
+          "type": "cross-domain",
+          "tier_reached": "bm25",
+          "latency_ms": 1.2360000014305115,
+          "top_score": 0.9029383455983406,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        {
+          "id": "cross-promotion",
+          "type": "cross-domain",
+          "tier_reached": "bm25",
+          "latency_ms": 1.49099999666214,
+          "top_score": 0.8706061843581493,
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        }
+      ],
+      "aggregate": {
+        "n": 28,
+        "quality": {
+          "recall_at_3": 0.6071428571428571,
+          "mrr": 0.6372448979591836,
+          "f1": 0.5714285714285714
+        },
+        "latency_mean_ms": 62.52864285664899,
+        "latency_p90_ms": 152.62900000810623,
+        "escalation_rate": 0.5714285714285714,
+        "reached_full_rate": 0,
+        "tier_counts": {
+          "bm25": 12,
+          "vector": 16
+        },
+        "per_type": {
+          "exact": {
+            "n": 5,
+            "recall_at_3": 0.6,
+            "mrr": 0.6
+          },
+          "semantic": {
+            "n": 8,
+            "recall_at_3": 0.625,
+            "mrr": 0.6678571428571429
+          },
+          "topical": {
+            "n": 5,
+            "recall_at_3": 0.6,
+            "mrr": 0.8
+          },
+          "alias": {
+            "n": 5,
+            "recall_at_3": 0.8,
+            "mrr": 0.8
+          },
+          "cross-domain": {
+            "n": 5,
+            "recall_at_3": 0.4,
+            "mrr": 0.3
+          }
+        }
+      }
+    }
+  ]
+}

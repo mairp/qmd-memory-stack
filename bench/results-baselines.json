@@ -1,0 +1,153 @@
+{
+  "fixture": "/root/qmd-memory-stack/bench/fixture.json",
+  "backends": {
+    "bm25": {
+      "n": 28,
+      "quality": {
+        "recall_at_3": 0.125,
+        "mrr": 0.14285714285714285,
+        "f1": 0.125
+      },
+      "latency_mean_ms": 0.958214286182608,
+      "latency_p90_ms": 1.49099999666214,
+      "per_type": {
+        "exact": {
+          "n": 5,
+          "recall_at_3": 0,
+          "mrr": 0
+        },
+        "semantic": {
+          "n": 8,
+          "recall_at_3": 0.25,
+          "mrr": 0.25
+        },
+        "topical": {
+          "n": 5,
+          "recall_at_3": 0.1,
+          "mrr": 0.2
+        },
+        "alias": {
+          "n": 5,
+          "recall_at_3": 0.2,
+          "mrr": 0.2
+        },
+        "cross-domain": {
+          "n": 5,
+          "recall_at_3": 0,
+          "mrr": 0
+        }
+      }
+    },
+    "vector": {
+      "n": 28,
+      "quality": {
+        "recall_at_3": 0.8214285714285714,
+        "mrr": 0.8229591836734693,
+        "f1": 0.7202380952380951
+      },
+      "latency_mean_ms": 103.46535714183536,
+      "latency_p90_ms": 151.72900000214577,
+      "per_type": {
+        "exact": {
+          "n": 5,
+          "recall_at_3": 1,
+          "mrr": 1
+        },
+        "semantic": {
+          "n": 8,
+          "recall_at_3": 0.75,
+          "mrr": 0.7303571428571429
+        },
+        "topical": {
+          "n": 5,
+          "recall_at_3": 0.6,
+          "mrr": 0.8
+        },
+        "alias": {
+          "n": 5,
+          "recall_at_3": 1,
+          "mrr": 1
+        },
+        "cross-domain": {
+          "n": 5,
+          "recall_at_3": 0.8,
+          "mrr": 0.64
+        }
+      }
+    },
+    "hybrid": {
+      "n": 28,
+      "quality": {
+        "recall_at_3": 0.7857142857142857,
+        "mrr": 0.6440901360544217,
+        "f1": 0.45833333333333337
+      },
+      "latency_mean_ms": 22372.972785713417,
+      "latency_p90_ms": 92731.26000002027,
+      "per_type": {
+        "exact": {
+          "n": 5,
+          "recall_at_3": 1,
+          "mrr": 0.7333333333333333
+        },
+        "semantic": {
+          "n": 8,
+          "recall_at_3": 0.75,
+          "mrr": 0.625
+        },
+        "topical": {
+          "n": 5,
+          "recall_at_3": 0.8,
+          "mrr": 0.9
+        },
+        "alias": {
+          "n": 5,
+          "recall_at_3": 1,
+          "mrr": 0.7
+        },
+        "cross-domain": {
+          "n": 5,
+          "recall_at_3": 0.4,
+          "mrr": 0.2735714285714286
+        }
+      }
+    },
+    "full": {
+      "n": 28,
+      "quality": {
+        "recall_at_3": 0.7678571428571429,
+        "mrr": 0.6434948979591837,
+        "f1": 0.45833333333333337
+      },
+      "latency_mean_ms": 21805.548571430147,
+      "latency_p90_ms": 42881.532000005245,
+      "per_type": {
+        "exact": {
+          "n": 5,
+          "recall_at_3": 1,
+          "mrr": 0.7333333333333333
+        },
+        "semantic": {
+          "n": 8,
+          "recall_at_3": 0.75,
+          "mrr": 0.6532738095238096
+        },
+        "topical": {
+          "n": 5,
+          "recall_at_3": 0.7,
+          "mrr": 0.9
+        },
+        "alias": {
+          "n": 5,
+          "recall_at_3": 1,
+          "mrr": 0.7
+        },
+        "cross-domain": {
+          "n": 5,
+          "recall_at_3": 0.4,
+          "mrr": 0.225
+        }
+      }
+    }
+  }
+}

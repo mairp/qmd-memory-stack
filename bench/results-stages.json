@@ -1,0 +1,2187 @@
+{
+  "fixture": "/root/qmd-memory-stack/bench/fixture.json",
+  "rows": [
+    {
+      "id": "exact-yangsuite",
+      "type": "exact",
+      "query": "YANGSuite VM 101 Cisco port 8480",
+      "expected_files": [
+        "infra/cws-yangsuite-vm.md"
+      ],
+      "stages": {
+        "bm25": {
+          "top_score": 0.9649831666280559,
+          "latency_ms": 2.6359999775886536,
+          "top_files": [
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md"
+          ],
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        "vector": {
+          "top_score": 0.7888136655092239,
+          "latency_ms": 101.01399999856949,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/cws-yangsuite-vm.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://openclaw-memory-dir/2026-06-12.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-12.md",
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md",
+            "qmd://openclaw-memory-dir/2026-06-18.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-18.md",
+            "qmd://openclaw-memory-dir/2026-06-11.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        "hybrid": {
+          "top_score": 1,
+          "latency_ms": 415.80000001192093,
+          "top_files": [
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://claude-memory-dir/infra/cws-yangsuite-vm.md",
+            "qmd://openclaw-memory-dir/2026-06-12.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-12.md",
+            "qmd://openclaw-memory-dir/2026-06-11.md",
+            "qmd://openclaw-memory-dir/2026-06-18.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-18.md",
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-11.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 0.3333333333333333,
+          "f1": 0,
+          "hit": false
+        },
+        "full": {
+          "top_score": 0.9323740343125908,
+          "latency_ms": 478.7679999768734,
+          "top_files": [
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://claude-memory-dir/infra/cws-yangsuite-vm.md",
+            "qmd://openclaw-memory-dir/2026-06-12.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-10.md",
+            "qmd://claude-memory-dir/infra/fleet-control-plane.md",
+            "qmd://openclaw-memory-dir/2026-06-10.md",
+            "qmd://claude-memory-dir/infra/dualboot-box-ssh.md",
+            "qmd://claude-memory-dir/infra/openclaw-on-mairp-setup.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-13.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 0.3333333333333333,
+          "f1": 0,
+          "hit": false
+        }
+      }
+    },
+    {
+      "id": "exact-firewall",
+      "type": "exact",
+      "query": "setup-firewall.sh FORWARD flush docker egress",
+      "expected_files": [
+        "infra/docker-egress-firewall.md"
+      ],
+      "stages": {
+        "bm25": {
+          "top_score": 0,
+          "latency_ms": 0.5570000112056732,
+          "top_files": [],
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        "vector": {
+          "top_score": 0.9054752066731453,
+          "latency_ms": 138.78900000452995,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/docker-egress-firewall.md",
+            "qmd://openclaw-memory-dir/2026-06-10.md",
+            "qmd://openclaw-memory-dir/2026-06-12.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-12.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-10.md",
+            "qmd://claude-memory-dir/infra/openclaw-on-mairp-setup.md",
+            "qmd://claude-memory-dir/infra/dualboot-box-ssh.md",
+            "qmd://claude-memory-dir/infra/agent-observability-stack.md",
+            "qmd://claude-memory-dir/infra/cws-yangsuite-vm.md",
+            "qmd://openclaw-memory-dir/2026-06-11.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        "hybrid": {
+          "top_score": 1,
+          "latency_ms": 558.2479999959469,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/docker-egress-firewall.md",
+            "qmd://openclaw-memory-dir/2026-06-10.md",
+            "qmd://openclaw-memory-dir/2026-06-12.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-12.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-10.md",
+            "qmd://claude-memory-dir/infra/dualboot-box-ssh.md",
+            "qmd://claude-memory-dir/infra/openclaw-on-mairp-setup.md",
+            "qmd://openclaw-memory-dir/2026-06-11.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-11.md",
+            "qmd://claude-memory-dir/infra/cws-yangsuite-vm.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        "full": {
+          "top_score": 0.9327640997233289,
+          "latency_ms": 506.2999999821186,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/docker-egress-firewall.md",
+            "qmd://openclaw-memory-dir/2026-06-10.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://openclaw-memory-dir/2026-06-12.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-12.md",
+            "qmd://openclaw-memory-dir/2026-06-18.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-18.md",
+            "qmd://claude-memory-dir/infra/agent-observability-stack.md",
+            "qmd://claude-memory-dir/infra/fleet-control-plane.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        }
+      }
+    },
+    {
+      "id": "exact-fleet",
+      "type": "exact",
+      "query": "fleet.sh fleet.service boot orchestrator",
+      "expected_files": [
+        "infra/fleet-control-plane.md"
+      ],
+      "stages": {
+        "bm25": {
+          "top_score": 0,
+          "latency_ms": 0.8869999945163727,
+          "top_files": [],
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        "vector": {
+          "top_score": 0.6904943287372589,
+          "latency_ms": 162.1129999756813,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/fleet-control-plane.md",
+            "qmd://claude-memory-dir/infra/agent-observability-stack.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://claude-memory-dir/infra/openclaw-on-mairp-setup.md",
+            "qmd://claude-memory-dir/infra/portfolio-sync-automation.md",
+            "qmd://openclaw-memory-dir/2026-06-12.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-12.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-18.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        "hybrid": {
+          "top_score": 1,
+          "latency_ms": 307.0600000023842,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/fleet-control-plane.md",
+            "qmd://claude-memory-dir/infra/agent-observability-stack.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://claude-memory-dir/infra/openclaw-on-mairp-setup.md",
+            "qmd://claude-memory-dir/infra/portfolio-sync-automation.md",
+            "qmd://openclaw-memory-dir/2026-06-12.md",
+            "qmd://openclaw-memory-dir/2026-06-18.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-12.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-18.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        "full": {
+          "top_score": 0.9327531154818057,
+          "latency_ms": 263.3630000054836,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/fleet-control-plane.md",
+            "qmd://claude-memory-dir/infra/agent-observability-stack.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://openclaw-memory-dir/2026-06-16.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-16.md",
+            "qmd://claude-memory-dir/infra/compass-stage-gateway-and-cc-shim.md",
+            "qmd://openclaw-memory-dir/2026-06-11.md",
+            "qmd://claude-memory-dir/infra/docker-egress-firewall.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-11.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        }
+      }
+    },
+    {
+      "id": "exact-kanban-ports",
+      "type": "exact",
+      "query": "kanban Hono SQLite API 3002 Next.js 3001",
+      "expected_files": [
+        "infra/kanban-netops-integration.md"
+      ],
+      "stages": {
+        "bm25": {
+          "top_score": 0,
+          "latency_ms": 0.6350000202655792,
+          "top_files": [],
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        "vector": {
+          "top_score": 0.7506362795829773,
+          "latency_ms": 169.5179999768734,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/kanban-netops-integration.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://claude-memory-dir/infra/claude-kanban-workflow.md",
+            "qmd://openclaw-memory-dir/2026-06-16.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-16.md",
+            "qmd://openclaw-memory-dir/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-15.md",
+            "qmd://claude-memory-dir/infra/portfolio-sync-automation.md",
+            "qmd://openclaw-memory-dir/2026-06-17.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        "hybrid": {
+          "top_score": 1,
+          "latency_ms": 592.9549999833107,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/kanban-netops-integration.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://claude-memory-dir/infra/claude-kanban-workflow.md",
+            "qmd://openclaw-memory-dir/2026-06-15.md",
+            "qmd://openclaw-memory-dir/2026-06-16.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-16.md",
+            "qmd://openclaw-memory-dir/2026-06-17.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-17.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        "full": {
+          "top_score": 0.932763882920785,
+          "latency_ms": 597.9290000200272,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/kanban-netops-integration.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/infra/claude-kanban-workflow.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-09.md",
+            "qmd://openclaw-memory-dir/2026-06-11.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-11.md",
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md",
+            "qmd://claude-memory-dir/infra/portfolio-sync-automation.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-13.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        }
+      }
+    },
+    {
+      "id": "exact-shim",
+      "type": "exact",
+      "query": "cc-compass-shim port 8088",
+      "expected_files": [
+        "infra/compass-stage-gateway-and-cc-shim.md"
+      ],
+      "stages": {
+        "bm25": {
+          "top_score": 0.9297740968831723,
+          "latency_ms": 1.3129999935626984,
+          "top_files": [
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md"
+          ],
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        "vector": {
+          "top_score": 0.5391402542591095,
+          "latency_ms": 120.57699999213219,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/compass-stage-gateway-and-cc-shim.md",
+            "qmd://claude-memory-dir/projects/digital-twin-career-agent.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://claude-memory-dir/infra/openclaw-on-mairp-setup.md",
+            "qmd://openclaw-memory-dir/2026-06-18.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-18.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        "hybrid": {
+          "top_score": 1,
+          "latency_ms": 603.6049999892712,
+          "top_files": [
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://claude-memory-dir/infra/compass-stage-gateway-and-cc-shim.md",
+            "qmd://claude-memory-dir/infra/cws-yangsuite-vm.md",
+            "qmd://claude-memory-dir/projects/digital-twin-career-agent.md",
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md",
+            "qmd://openclaw-memory-dir/2026-06-18.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-18.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-11.md",
+            "qmd://claude-memory-dir/infra/openclaw-on-mairp-setup.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 0.3333333333333333,
+          "f1": 0,
+          "hit": false
+        },
+        "full": {
+          "top_score": 0.9323546636992728,
+          "latency_ms": 730.2349999845028,
+          "top_files": [
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://claude-memory-dir/infra/compass-stage-gateway-and-cc-shim.md",
+            "qmd://claude-memory-dir/infra/cws-yangsuite-vm.md",
+            "qmd://openclaw-memory-dir/2026-06-12.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-12.md",
+            "qmd://claude-memory-dir/infra/local-arc-inference-qwen3.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-10.md",
+            "qmd://openclaw-memory-dir/2026-06-16.md",
+            "qmd://openclaw-memory-dir/2026-06-10.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 0.3333333333333333,
+          "f1": 0,
+          "hit": false
+        }
+      }
+    },
+    {
+      "id": "semantic-pipe",
+      "type": "semantic",
+      "query": "how should I start every reply I send to Marlon",
+      "expected_files": [
+        "feedback/prefix-replies-with-pipe.md"
+      ],
+      "stages": {
+        "bm25": {
+          "top_score": 0,
+          "latency_ms": 0.9000000059604645,
+          "top_files": [],
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        "vector": {
+          "top_score": 0.5458530783653259,
+          "latency_ms": 151.72900000214577,
+          "top_files": [
+            "qmd://openclaw-memory-dir/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-16.md",
+            "qmd://openclaw-memory-dir/2026-06-14.md",
+            "qmd://claude-memory-dir/feedback/prefix-replies-with-pipe.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-14.md",
+            "qmd://openclaw-memory-dir/2026-06-16.md",
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md"
+          ],
+          "recall_at_3": 0,
+          "mrr": 0.2,
+          "f1": 0,
+          "hit": false
+        },
+        "hybrid": {
+          "top_score": 1,
+          "latency_ms": 717.9389999806881,
+          "top_files": [
+            "qmd://openclaw-memory-dir/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-16.md",
+            "qmd://openclaw-memory-dir/2026-06-14.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-14.md",
+            "qmd://claude-memory-dir/feedback/prefix-replies-with-pipe.md",
+            "qmd://openclaw-memory-dir/2026-06-16.md",
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md"
+          ],
+          "recall_at_3": 0,
+          "mrr": 0.16666666666666666,
+          "f1": 0,
+          "hit": false
+        },
+        "full": {
+          "top_score": 0.9174992992773005,
+          "latency_ms": 607.5930000245571,
+          "top_files": [
+            "qmd://openclaw-memory-dir/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-15.md",
+            "qmd://openclaw-memory-dir/2026-06-14.md",
+            "qmd://claude-memory-dir/feedback/prefix-replies-with-pipe.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-16.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-14.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-13.md",
+            "qmd://openclaw-memory-dir/2026-06-18.md",
+            "qmd://claude-memory-dir/MEMORY.md"
+          ],
+          "recall_at_3": 0,
+          "mrr": 0.25,
+          "f1": 0,
+          "hit": false
+        }
+      }
+    },
+    {
+      "id": "semantic-commit",
+      "type": "semantic",
+      "query": "which email address and signoff do I use when authoring git commits",
+      "expected_files": [
+        "feedback/git-commit-identity-and-signoff.md"
+      ],
+      "stages": {
+        "bm25": {
+          "top_score": 0.9652697858622901,
+          "latency_ms": 1.8729999959468842,
+          "top_files": [
+            "qmd://claude-memory-dir/feedback/git-commit-identity-and-signoff.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        "vector": {
+          "top_score": 0.86883944272995,
+          "latency_ms": 143.38699999451637,
+          "top_files": [
+            "qmd://claude-memory-dir/feedback/git-commit-identity-and-signoff.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://claude-memory-dir/projects/public-agent-demo-repos.md",
+            "qmd://claude-memory-dir/infra/portfolio-sync-automation.md",
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        "hybrid": {
+          "top_score": 1,
+          "latency_ms": 185.19799998402596,
+          "top_files": [
+            "qmd://claude-memory-dir/feedback/git-commit-identity-and-signoff.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://claude-memory-dir/projects/public-agent-demo-repos.md",
+            "qmd://claude-memory-dir/infra/portfolio-sync-automation.md",
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md",
+            "qmd://claude-memory-dir/feedback/prefix-replies-with-pipe.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        "full": {
+          "top_score": 0.9327497985980645,
+          "latency_ms": 145.80500000715256,
+          "top_files": [
+            "qmd://claude-memory-dir/feedback/git-commit-identity-and-signoff.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/projects/public-agent-demo-repos.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://claude-memory-dir/infra/portfolio-sync-automation.md",
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md",
+            "qmd://claude-memory-dir/feedback/prefix-replies-with-pipe.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        }
+      }
+    },
+    {
+      "id": "semantic-observability",
+      "type": "semantic",
+      "query": "where do I view dashboards, metrics and traces for the agent fleet",
+      "expected_files": [
+        "infra/agent-observability-stack.md"
+      ],
+      "stages": {
+        "bm25": {
+          "top_score": 0,
+          "latency_ms": 0.8919999897480011,
+          "top_files": [],
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        "vector": {
+          "top_score": 0.5789526104927063,
+          "latency_ms": 117.19800001382828,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/agent-observability-stack.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://claude-memory-dir/projects/digital-twin-career-agent.md",
+            "qmd://openclaw-memory-dir/2026-06-11.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-11.md",
+            "qmd://claude-memory-dir/infra/fleet-control-plane.md",
+            "qmd://openclaw-memory-dir/2026-06-23.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-23.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        "hybrid": {
+          "top_score": 1,
+          "latency_ms": 12964.68599998951,
+          "top_files": [
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-17.md",
+            "qmd://claude-memory-dir/infra/agent-observability-stack.md",
+            "qmd://openclaw-memory-dir/2026-06-17.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-16.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://claude-memory-dir/projects/digital-twin-career-agent.md",
+            "qmd://openclaw-memory-dir/2026-06-16.md",
+            "qmd://openclaw-memory-dir/2026-06-23.md",
+            "qmd://claude-memory-dir/infra/fleet-control-plane.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 0.5,
+          "f1": 0,
+          "hit": false
+        },
+        "full": {
+          "top_score": 0.8750324811546272,
+          "latency_ms": 26258.32800000906,
+          "top_files": [
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-17.md",
+            "qmd://claude-memory-dir/infra/agent-observability-stack.md",
+            "qmd://openclaw-memory-dir/2026-06-17.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-16.md",
+            "qmd://openclaw-memory-dir/2026-06-11.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-23.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-11.md",
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-10.md",
+            "qmd://openclaw-memory-dir/2026-06-12.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 0.5,
+          "f1": 0,
+          "hit": false
+        }
+      }
+    },
+    {
+      "id": "semantic-approval",
+      "type": "semantic",
+      "query": "why does a command ask for permission even though its path is allowlisted",
+      "expected_files": [
+        "infra/openclaw-exec-approval-shell-substitution.md"
+      ],
+      "stages": {
+        "bm25": {
+          "top_score": 0,
+          "latency_ms": 1.2170000076293945,
+          "top_files": [],
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        "vector": {
+          "top_score": 0.617760181427002,
+          "latency_ms": 93.64500001072884,
+          "top_files": [
+            "qmd://openclaw-memory-dir/2026-06-16.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-16.md",
+            "qmd://openclaw-memory-dir/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-15.md",
+            "qmd://openclaw-memory-dir/2026-06-17.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-17.md",
+            "qmd://claude-memory-dir/infra/openclaw-exec-approval-shell-substitution.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-19.md",
+            "qmd://openclaw-memory-dir/2026-06-19.md",
+            "qmd://claude-memory-dir/infra/openclaw-on-mairp-setup.md"
+          ],
+          "recall_at_3": 0,
+          "mrr": 0.14285714285714285,
+          "f1": 0,
+          "hit": false
+        },
+        "hybrid": {
+          "top_score": 1,
+          "latency_ms": 34248.986999988556,
+          "top_files": [
+            "qmd://openclaw-memory-dir/2026-06-16.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-19.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-16.md",
+            "qmd://openclaw-memory-dir/2026-06-15.md",
+            "qmd://openclaw-memory-dir/2026-06-17.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-17.md",
+            "qmd://openclaw-memory-dir/2026-06-19.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-18.md",
+            "qmd://openclaw-memory-dir/2026-06-18.md"
+          ],
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        "full": {
+          "top_score": 0.8761126242560816,
+          "latency_ms": 39581.10100001097,
+          "top_files": [
+            "qmd://openclaw-memory-dir/2026-06-16.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-19.md",
+            "qmd://claude-memory-dir/infra/openclaw-exec-approval-shell-substitution.md",
+            "qmd://claude-memory-dir/infra/portfolio-sync-automation.md",
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md",
+            "qmd://claude-memory-dir/infra/agent-observability-stack.md",
+            "qmd://openclaw-memory-dir/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-16.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-15.md",
+            "qmd://claude-memory-dir/infra/openclaw-on-mairp-setup.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 0.3333333333333333,
+          "f1": 0,
+          "hit": false
+        }
+      }
+    },
+    {
+      "id": "semantic-chatbot",
+      "type": "semantic",
+      "query": "the secure public assistant on my personal portfolio website",
+      "expected_files": [
+        "projects/digital-twin-career-agent.md"
+      ],
+      "stages": {
+        "bm25": {
+          "top_score": 0,
+          "latency_ms": 0.5979999899864197,
+          "top_files": [],
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        "vector": {
+          "top_score": 0.5643901526927948,
+          "latency_ms": 86.6860000193119,
+          "top_files": [
+            "qmd://claude-memory-dir/projects/digital-twin-career-agent.md",
+            "qmd://claude-memory-dir/infra/portfolio-sync-automation.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-17.md",
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        "hybrid": {
+          "top_score": 1,
+          "latency_ms": 98853.01600000262,
+          "top_files": [
+            "qmd://claude-memory-dir/projects/digital-twin-career-agent.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-17.md",
+            "qmd://claude-memory-dir/infra/portfolio-sync-automation.md",
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md",
+            "qmd://openclaw-memory-dir/2026-06-16.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-16.md",
+            "qmd://openclaw-memory-dir/2026-06-17.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://claude-memory-dir/projects/public-agent-demo-repos.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        "full": {
+          "top_score": 0.8776196945165194,
+          "latency_ms": 21599.623999983072,
+          "top_files": [
+            "qmd://claude-memory-dir/projects/digital-twin-career-agent.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-17.md",
+            "qmd://claude-memory-dir/infra/portfolio-sync-automation.md",
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md",
+            "qmd://openclaw-memory-dir/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-10.md",
+            "qmd://claude-memory-dir/infra/openclaw-on-mairp-setup.md",
+            "qmd://openclaw-memory-dir/2026-06-16.md",
+            "qmd://claude-memory-root/MEMORY.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        }
+      }
+    },
+    {
+      "id": "semantic-linkedin",
+      "type": "semantic",
+      "query": "the agent that publishes professional updates for me",
+      "expected_files": [
+        "infra/linky-linkedin-agent.md"
+      ],
+      "stages": {
+        "bm25": {
+          "top_score": 0.9393804066803895,
+          "latency_ms": 1.3289999961853027,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        "vector": {
+          "top_score": 0.5041567981243134,
+          "latency_ms": 81.18400001525879,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        "hybrid": {
+          "top_score": 1,
+          "latency_ms": 94.18400001525879,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md",
+            "qmd://claude-memory-dir/projects/digital-twin-career-agent.md",
+            "qmd://openclaw-memory-dir/2026-06-23.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-23.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-10.md",
+            "qmd://openclaw-memory-dir/2026-06-17.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-17.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        "full": {
+          "top_score": 0.9301217491605818,
+          "latency_ms": 9437.904000014067,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md",
+            "qmd://claude-memory-dir/projects/digital-twin-career-agent.md",
+            "qmd://openclaw-memory-dir/2026-06-23.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-23.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-10.md",
+            "qmd://openclaw-memory-dir/2026-06-17.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-17.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        }
+      }
+    },
+    {
+      "id": "semantic-embeddings",
+      "type": "semantic",
+      "query": "can the hosted gpt-5 model produce text embeddings",
+      "expected_files": [
+        "infra/core42-compass-capabilities.md"
+      ],
+      "stages": {
+        "bm25": {
+          "top_score": 0.8962615506772306,
+          "latency_ms": 1.2150000035762787,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md"
+          ],
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        "vector": {
+          "top_score": 0.617877185344696,
+          "latency_ms": 83.82300001382828,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/compass-stage-gateway-and-cc-shim.md",
+            "qmd://claude-memory-dir/infra/core42-compass-capabilities.md",
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md",
+            "qmd://claude-memory-dir/infra/local-arc-inference-qwen3.md",
+            "qmd://openclaw-memory-dir/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/rem/2026-06-09.md",
+            "qmd://openclaw-memory-root/MEMORY.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 0.5,
+          "f1": 0,
+          "hit": false
+        },
+        "hybrid": {
+          "top_score": 1,
+          "latency_ms": 105.52799999713898,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md",
+            "qmd://claude-memory-dir/infra/compass-stage-gateway-and-cc-shim.md",
+            "qmd://claude-memory-dir/infra/core42-compass-capabilities.md",
+            "qmd://claude-memory-dir/infra/local-arc-inference-qwen3.md",
+            "qmd://openclaw-memory-dir/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/rem/2026-06-09.md",
+            "qmd://openclaw-memory-root/MEMORY.md",
+            "qmd://openclaw-memory-dir/dreaming/rem/2026-06-13.md",
+            "qmd://claude-memory-dir/infra/fleet-control-plane.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 0.3333333333333333,
+          "f1": 0,
+          "hit": false
+        },
+        "full": {
+          "top_score": 0.8828823676491192,
+          "latency_ms": 19762.001000016928,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md",
+            "qmd://claude-memory-dir/infra/compass-stage-gateway-and-cc-shim.md",
+            "qmd://openclaw-memory-dir/dreaming/rem/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/rem/2026-06-16.md",
+            "qmd://openclaw-memory-dir/dreaming/rem/2026-06-17.md",
+            "qmd://openclaw-memory-dir/dreaming/rem/2026-06-18.md",
+            "qmd://claude-memory-dir/infra/core42-compass-capabilities.md",
+            "qmd://openclaw-memory-dir/dreaming/rem/2026-06-14.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-18.md",
+            "qmd://openclaw-memory-dir/2026-06-17.md"
+          ],
+          "recall_at_3": 0,
+          "mrr": 0.14285714285714285,
+          "f1": 0,
+          "hit": false
+        }
+      }
+    },
+    {
+      "id": "semantic-dualboot",
+      "type": "semantic",
+      "query": "the machine where Windows and Ubuntu share a single IP address",
+      "expected_files": [
+        "infra/dualboot-box-ssh.md"
+      ],
+      "stages": {
+        "bm25": {
+          "top_score": 0,
+          "latency_ms": 1.0190000236034393,
+          "top_files": [],
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        "vector": {
+          "top_score": 0.6516771614551544,
+          "latency_ms": 84.9379999935627,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/dualboot-box-ssh.md",
+            "qmd://openclaw-memory-dir/2026-06-10.md",
+            "qmd://openclaw-memory-dir/2026-06-12.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-12.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://claude-memory-dir/projects/digital-twin-career-agent.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-10.md",
+            "qmd://openclaw-memory-dir/2026-06-11.md",
+            "qmd://claude-memory-dir/infra/cws-yangsuite-vm.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        "hybrid": {
+          "top_score": 1,
+          "latency_ms": 11462.180999994278,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/dualboot-box-ssh.md",
+            "qmd://openclaw-memory-dir/2026-06-10.md",
+            "qmd://openclaw-memory-dir/2026-06-12.md",
+            "qmd://openclaw-memory-dir/2026-06-11.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-11.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-12.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://claude-memory-dir/infra/cws-yangsuite-vm.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-10.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        "full": {
+          "top_score": 0.9326969870381375,
+          "latency_ms": 27470.421000003815,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/dualboot-box-ssh.md",
+            "qmd://openclaw-memory-dir/2026-06-10.md",
+            "qmd://openclaw-memory-dir/2026-06-12.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://openclaw-memory-dir/2026-06-11.md",
+            "qmd://claude-memory-dir/projects/digital-twin-career-agent.md",
+            "qmd://openclaw-memory-dir/2026-06-13.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-13.md",
+            "qmd://claude-memory-dir/infra/docker-egress-firewall.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        }
+      }
+    },
+    {
+      "id": "topical-compass",
+      "type": "topical",
+      "query": "Core42 Compass gateway setup and model capabilities",
+      "expected_files": [
+        "infra/core42-compass-capabilities.md",
+        "infra/compass-stage-gateway-and-cc-shim.md"
+      ],
+      "stages": {
+        "bm25": {
+          "top_score": 0.9135893529534209,
+          "latency_ms": 0.7549999952316284,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/openclaw-on-mairp-setup.md"
+          ],
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        "vector": {
+          "top_score": 0.563326895236969,
+          "latency_ms": 78.50699999928474,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/compass-stage-gateway-and-cc-shim.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://openclaw-memory-dir/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-15.md",
+            "qmd://claude-memory-dir/infra/core42-compass-capabilities.md",
+            "qmd://openclaw-memory-root/MEMORY.md",
+            "qmd://openclaw-memory-dir/2026-06-16.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-16.md",
+            "qmd://claude-memory-dir/projects/digital-twin-career-agent.md"
+          ],
+          "recall_at_3": 0.5,
+          "mrr": 1,
+          "f1": 0.6666666666666666,
+          "hit": true
+        },
+        "hybrid": {
+          "top_score": 1,
+          "latency_ms": 87.27599999308586,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/openclaw-on-mairp-setup.md",
+            "qmd://claude-memory-dir/infra/compass-stage-gateway-and-cc-shim.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://openclaw-memory-dir/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-15.md",
+            "qmd://claude-memory-dir/infra/core42-compass-capabilities.md",
+            "qmd://openclaw-memory-root/MEMORY.md",
+            "qmd://openclaw-memory-dir/2026-06-16.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-16.md"
+          ],
+          "recall_at_3": 0.5,
+          "mrr": 0.5,
+          "f1": 0.6666666666666666,
+          "hit": true
+        },
+        "full": {
+          "top_score": 0.9272446655974002,
+          "latency_ms": 26942.41100001335,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/openclaw-on-mairp-setup.md",
+            "qmd://claude-memory-dir/infra/compass-stage-gateway-and-cc-shim.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/projects/digital-twin-career-agent.md",
+            "qmd://claude-memory-dir/infra/core42-compass-capabilities.md",
+            "qmd://openclaw-memory-root/MEMORY.md",
+            "qmd://openclaw-memory-dir/2026-06-09.md",
+            "qmd://openclaw-memory-dir/2026-06-14.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-09.md"
+          ],
+          "recall_at_3": 0.5,
+          "mrr": 0.5,
+          "f1": 0.6666666666666666,
+          "hit": true
+        }
+      }
+    },
+    {
+      "id": "topical-kanban",
+      "type": "topical",
+      "query": "the kanban board system and how cards get worked",
+      "expected_files": [
+        "infra/kanban-netops-integration.md",
+        "infra/claude-kanban-workflow.md"
+      ],
+      "stages": {
+        "bm25": {
+          "top_score": 0,
+          "latency_ms": 0.6190000176429749,
+          "top_files": [],
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        "vector": {
+          "top_score": 0.6033724546432495,
+          "latency_ms": 82.86100000143051,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/claude-kanban-workflow.md",
+            "qmd://claude-memory-dir/infra/kanban-netops-integration.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md",
+            "qmd://claude-memory-dir/infra/portfolio-sync-automation.md",
+            "qmd://openclaw-memory-dir/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-15.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        "hybrid": {
+          "top_score": 1,
+          "latency_ms": 11400.634000003338,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/claude-kanban-workflow.md",
+            "qmd://claude-memory-dir/infra/kanban-netops-integration.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md",
+            "qmd://openclaw-memory-dir/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-15.md",
+            "qmd://claude-memory-dir/infra/portfolio-sync-automation.md",
+            "qmd://openclaw-memory-dir/2026-06-16.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-16.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        "full": {
+          "top_score": 0.932066304648834,
+          "latency_ms": 19369.925999999046,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/claude-kanban-workflow.md",
+            "qmd://claude-memory-dir/infra/kanban-netops-integration.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://claude-memory-dir/projects/digital-twin-career-agent.md",
+            "qmd://openclaw-memory-dir/2026-06-17.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-17.md",
+            "qmd://claude-memory-dir/feedback/prefix-replies-with-pipe.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-10.md",
+            "qmd://claude-memory-dir/projects/public-agent-demo-repos.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        }
+      }
+    },
+    {
+      "id": "topical-openclaw-agents",
+      "type": "topical",
+      "query": "OpenClaw agents that post to social media and sync public content",
+      "expected_files": [
+        "infra/portfolio-sync-automation.md",
+        "infra/linky-linkedin-agent.md"
+      ],
+      "stages": {
+        "bm25": {
+          "top_score": 0.9550379430679186,
+          "latency_ms": 1.1650000214576721,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md"
+          ],
+          "recall_at_3": 0.5,
+          "mrr": 1,
+          "f1": 0.5,
+          "hit": true
+        },
+        "vector": {
+          "top_score": 0.676322877407074,
+          "latency_ms": 91.86300000548363,
+          "top_files": [
+            "qmd://openclaw-memory-dir/2026-06-16.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-16.md",
+            "qmd://openclaw-memory-dir/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-15.md",
+            "qmd://openclaw-memory-dir/2026-06-11.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-11.md",
+            "qmd://openclaw-memory-dir/2026-06-10.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-10.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-09.md",
+            "qmd://openclaw-memory-dir/2026-06-09.md"
+          ],
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        "hybrid": {
+          "top_score": 1,
+          "latency_ms": 95.4990000128746,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md",
+            "qmd://openclaw-memory-dir/2026-06-16.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-16.md",
+            "qmd://openclaw-memory-dir/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-15.md",
+            "qmd://openclaw-memory-dir/2026-06-11.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-11.md",
+            "qmd://openclaw-memory-dir/2026-06-10.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-10.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-09.md"
+          ],
+          "recall_at_3": 0.5,
+          "mrr": 1,
+          "f1": 0.5,
+          "hit": true
+        },
+        "full": {
+          "top_score": 0.9327251472797149,
+          "latency_ms": 15811.411000013351,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md",
+            "qmd://openclaw-memory-dir/2026-06-16.md",
+            "qmd://openclaw-memory-dir/2026-06-09.md",
+            "qmd://openclaw-memory-root/MEMORY.md",
+            "qmd://openclaw-memory-dir/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-16.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-09.md",
+            "qmd://claude-memory-dir/infra/openclaw-on-mairp-setup.md",
+            "qmd://openclaw-memory-dir/2026-06-10.md"
+          ],
+          "recall_at_3": 0.5,
+          "mrr": 1,
+          "f1": 0.5,
+          "hit": true
+        }
+      }
+    },
+    {
+      "id": "topical-arc-gpu",
+      "type": "topical",
+      "query": "using the Intel Arc integrated GPU for local inference and embeddings",
+      "expected_files": [
+        "infra/local-arc-inference-qwen3.md",
+        "infra/claude-qmd-memory.md"
+      ],
+      "stages": {
+        "bm25": {
+          "top_score": 0,
+          "latency_ms": 0.7269999980926514,
+          "top_files": [],
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        "vector": {
+          "top_score": 0.7235914766788483,
+          "latency_ms": 84.59000000357628,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/local-arc-inference-qwen3.md",
+            "qmd://claude-memory-dir/infra/core42-compass-capabilities.md"
+          ],
+          "recall_at_3": 0.5,
+          "mrr": 1,
+          "f1": 0.5,
+          "hit": true
+        },
+        "hybrid": {
+          "top_score": 1,
+          "latency_ms": 89146.74900001287,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/local-arc-inference-qwen3.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://claude-memory-dir/infra/claude-qmd-memory.md",
+            "qmd://claude-memory-dir/infra/core42-compass-capabilities.md",
+            "qmd://openclaw-memory-dir/2026-06-12.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-12.md",
+            "qmd://openclaw-memory-dir/2026-06-18.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-18.md",
+            "qmd://openclaw-memory-dir/2026-06-13.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        "full": {
+          "top_score": 0.9327541878796941,
+          "latency_ms": 48861.965000003576,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/local-arc-inference-qwen3.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://claude-memory-dir/infra/claude-qmd-memory.md",
+            "qmd://openclaw-memory-dir/dreaming/rem/2026-06-09.md",
+            "qmd://openclaw-memory-dir/2026-06-11.md",
+            "qmd://openclaw-memory-root/MEMORY.md",
+            "qmd://openclaw-memory-dir/2026-06-17.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-17.md",
+            "qmd://claude-memory-dir/infra/fleet-control-plane.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        }
+      }
+    },
+    {
+      "id": "topical-public-repos",
+      "type": "topical",
+      "query": "public sanitized demo repositories of my agents",
+      "expected_files": [
+        "projects/public-agent-demo-repos.md",
+        "infra/linky-linkedin-agent.md"
+      ],
+      "stages": {
+        "bm25": {
+          "top_score": 0,
+          "latency_ms": 0.45100000500679016,
+          "top_files": [],
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        "vector": {
+          "top_score": 0.660404622554779,
+          "latency_ms": 97.96899998188019,
+          "top_files": [
+            "qmd://claude-memory-dir/projects/public-agent-demo-repos.md",
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://openclaw-memory-dir/2026-06-12.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-12.md",
+            "qmd://claude-memory-dir/infra/agent-observability-stack.md",
+            "qmd://openclaw-memory-dir/2026-06-11.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-11.md",
+            "qmd://claude-memory-dir/projects/digital-twin-career-agent.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        "hybrid": {
+          "top_score": 1,
+          "latency_ms": 92731.26000002027,
+          "top_files": [
+            "qmd://claude-memory-dir/projects/public-agent-demo-repos.md",
+            "qmd://openclaw-memory-dir/2026-06-12.md",
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-12.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-11.md",
+            "qmd://openclaw-memory-dir/2026-06-11.md",
+            "qmd://claude-memory-dir/projects/digital-twin-career-agent.md",
+            "qmd://openclaw-memory-dir/2026-06-17.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 0.6666666666666666,
+          "hit": true
+        },
+        "full": {
+          "top_score": 0.9327603964408092,
+          "latency_ms": 30537.929000020027,
+          "top_files": [
+            "qmd://claude-memory-dir/projects/public-agent-demo-repos.md",
+            "qmd://openclaw-memory-dir/2026-06-12.md",
+            "qmd://claude-memory-dir/infra/agent-observability-stack.md",
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-12.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-09.md",
+            "qmd://claude-memory-dir/infra/portfolio-sync-automation.md",
+            "qmd://openclaw-memory-dir/2026-06-09.md"
+          ],
+          "recall_at_3": 0.5,
+          "mrr": 1,
+          "f1": 0.6666666666666666,
+          "hit": true
+        }
+      }
+    },
+    {
+      "id": "alias-twin",
+      "type": "alias",
+      "query": "my career digital twin",
+      "expected_files": [
+        "projects/digital-twin-career-agent.md"
+      ],
+      "stages": {
+        "bm25": {
+          "top_score": 0.938005073069614,
+          "latency_ms": 0.585999995470047,
+          "top_files": [
+            "qmd://claude-memory-dir/projects/digital-twin-career-agent.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        "vector": {
+          "top_score": 0.5002239048480988,
+          "latency_ms": 111.46599999070168,
+          "top_files": [
+            "qmd://claude-memory-dir/projects/digital-twin-career-agent.md",
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        "hybrid": {
+          "top_score": 1,
+          "latency_ms": 9881.273999989033,
+          "top_files": [
+            "qmd://claude-memory-dir/projects/digital-twin-career-agent.md",
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md",
+            "qmd://openclaw-memory-dir/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-15.md",
+            "qmd://openclaw-memory-dir/2026-06-16.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-17.md",
+            "qmd://claude-memory-dir/infra/fleet-control-plane.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-16.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        "full": {
+          "top_score": 0.932729607915116,
+          "latency_ms": 31004.481999993324,
+          "top_files": [
+            "qmd://claude-memory-dir/projects/digital-twin-career-agent.md",
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://openclaw-memory-dir/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-15.md",
+            "qmd://openclaw-memory-dir/2026-06-17.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-10.md",
+            "qmd://openclaw-memory-dir/2026-06-11.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-11.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        }
+      }
+    },
+    {
+      "id": "alias-relay",
+      "type": "alias",
+      "query": "what does Relay use to drive the board",
+      "expected_files": [
+        "infra/kanban-netops-integration.md"
+      ],
+      "stages": {
+        "bm25": {
+          "top_score": 0,
+          "latency_ms": 0.6210000216960907,
+          "top_files": [],
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        "vector": {
+          "top_score": 0.36355477571487427,
+          "latency_ms": 102.74300000071526,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/kanban-netops-integration.md",
+            "qmd://claude-memory-dir/infra/claude-kanban-workflow.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://openclaw-memory-dir/2026-06-17.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-17.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-16.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        "hybrid": {
+          "top_score": 1,
+          "latency_ms": 88468.15999999642,
+          "top_files": [
+            "qmd://openclaw-memory-dir/2026-06-17.md",
+            "qmd://claude-memory-dir/infra/kanban-netops-integration.md",
+            "qmd://openclaw-memory-dir/2026-06-16.md",
+            "qmd://openclaw-memory-dir/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/rem/2026-06-11.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-17.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-16.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-15.md",
+            "qmd://claude-memory-dir/infra/claude-kanban-workflow.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 0.5,
+          "f1": 0,
+          "hit": false
+        },
+        "full": {
+          "top_score": 0.875029928455998,
+          "latency_ms": 36802.4090000093,
+          "top_files": [
+            "qmd://openclaw-memory-dir/2026-06-17.md",
+            "qmd://claude-memory-dir/infra/kanban-netops-integration.md",
+            "qmd://openclaw-memory-dir/2026-06-16.md",
+            "qmd://openclaw-memory-dir/2026-06-15.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://openclaw-memory-dir/2026-06-10.md",
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md",
+            "qmd://openclaw-memory-dir/dreaming/rem/2026-06-10.md",
+            "qmd://openclaw-memory-dir/2026-06-11.md",
+            "qmd://openclaw-memory-dir/2026-06-18.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 0.5,
+          "f1": 0,
+          "hit": false
+        }
+      }
+    },
+    {
+      "id": "alias-duby",
+      "type": "alias",
+      "query": "the duby litellm port conflict fix",
+      "expected_files": [
+        "infra/fleet-control-plane.md"
+      ],
+      "stages": {
+        "bm25": {
+          "top_score": 0.9473612821488808,
+          "latency_ms": 0.8849999904632568,
+          "top_files": [
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md"
+          ],
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        "vector": {
+          "top_score": 0.46747279167175293,
+          "latency_ms": 77.13600000739098,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/fleet-control-plane.md",
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        "hybrid": {
+          "top_score": 1,
+          "latency_ms": 14316.738999992609,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/fleet-control-plane.md",
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-10.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://claude-memory-dir/infra/openclaw-on-mairp-setup.md",
+            "qmd://openclaw-memory-dir/2026-06-12.md",
+            "qmd://openclaw-memory-dir/2026-06-10.md",
+            "qmd://openclaw-memory-dir/2026-06-23.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-23.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        "full": {
+          "top_score": 0.9327182771839829,
+          "latency_ms": 26761.538000017405,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/fleet-control-plane.md",
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-10.md",
+            "qmd://openclaw-memory-dir/2026-06-24.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-12.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-24.md",
+            "qmd://claude-memory-dir/infra/local-arc-inference-qwen3.md",
+            "qmd://openclaw-memory-dir/2026-06-11.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        }
+      }
+    },
+    {
+      "id": "alias-repos",
+      "type": "alias",
+      "query": "the kedin and havan repositories",
+      "expected_files": [
+        "projects/public-agent-demo-repos.md"
+      ],
+      "stages": {
+        "bm25": {
+          "top_score": 0,
+          "latency_ms": 0.3709999918937683,
+          "top_files": [],
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        "vector": {
+          "top_score": 0.4187447428703308,
+          "latency_ms": 110.55599999427795,
+          "top_files": [
+            "qmd://claude-memory-dir/projects/public-agent-demo-repos.md",
+            "qmd://openclaw-memory-dir/2026-06-12.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-12.md",
+            "qmd://claude-memory-dir/infra/portfolio-sync-automation.md",
+            "qmd://openclaw-memory-dir/2026-06-11.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-11.md",
+            "qmd://openclaw-memory-dir/2026-06-10.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-10.md",
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-13.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        "hybrid": {
+          "top_score": 1,
+          "latency_ms": 13582.166999995708,
+          "top_files": [
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-13.md",
+            "qmd://claude-memory-dir/projects/public-agent-demo-repos.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-18.md",
+            "qmd://openclaw-memory-dir/2026-06-12.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-12.md",
+            "qmd://openclaw-memory-dir/2026-06-14.md",
+            "qmd://openclaw-memory-dir/2026-06-13.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-17.md",
+            "qmd://openclaw-memory-dir/2026-06-18.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-10.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 0.5,
+          "f1": 0,
+          "hit": false
+        },
+        "full": {
+          "top_score": 0.8752402179769486,
+          "latency_ms": 44100.631999999285,
+          "top_files": [
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-13.md",
+            "qmd://claude-memory-dir/projects/public-agent-demo-repos.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-18.md",
+            "qmd://openclaw-memory-dir/2026-06-12.md",
+            "qmd://openclaw-memory-dir/2026-06-17.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-11.md",
+            "qmd://openclaw-memory-dir/2026-06-11.md",
+            "qmd://openclaw-memory-dir/2026-06-10.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 0.5,
+          "f1": 0,
+          "hit": false
+        }
+      }
+    },
+    {
+      "id": "alias-portfolio",
+      "type": "alias",
+      "query": "the daily job that syncs mairp.ai and the chatbot knowledge base",
+      "expected_files": [
+        "infra/portfolio-sync-automation.md"
+      ],
+      "stages": {
+        "bm25": {
+          "top_score": 0,
+          "latency_ms": 0.7159999907016754,
+          "top_files": [],
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        "vector": {
+          "top_score": 0.6312303245067596,
+          "latency_ms": 79.85999998450279,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/portfolio-sync-automation.md",
+            "qmd://claude-memory-dir/projects/digital-twin-career-agent.md",
+            "qmd://openclaw-memory-dir/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-15.md",
+            "qmd://openclaw-memory-dir/2026-06-17.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-17.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        "hybrid": {
+          "top_score": 1,
+          "latency_ms": 14016.851999998093,
+          "top_files": [
+            "qmd://claude-memory-dir/projects/digital-twin-career-agent.md",
+            "qmd://claude-memory-dir/infra/portfolio-sync-automation.md",
+            "qmd://openclaw-memory-dir/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-15.md",
+            "qmd://openclaw-memory-dir/2026-06-16.md",
+            "qmd://openclaw-memory-dir/2026-06-17.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-16.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-17.md",
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md",
+            "qmd://claude-memory-root/MEMORY.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 0.5,
+          "f1": 0,
+          "hit": false
+        },
+        "full": {
+          "top_score": 0.932628784808262,
+          "latency_ms": 16341.394999980927,
+          "top_files": [
+            "qmd://claude-memory-dir/projects/digital-twin-career-agent.md",
+            "qmd://claude-memory-dir/infra/portfolio-sync-automation.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-10.md",
+            "qmd://openclaw-memory-dir/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-15.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-09.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-14.md",
+            "qmd://openclaw-memory-dir/2026-06-14.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 0.5,
+          "f1": 0,
+          "hit": false
+        }
+      }
+    },
+    {
+      "id": "cross-whatsapp",
+      "type": "cross-domain",
+      "query": "the WhatsApp Message Yourself self-chat channel for the assistant",
+      "expected_files": [
+        "2026-06-09.md"
+      ],
+      "stages": {
+        "bm25": {
+          "top_score": 0,
+          "latency_ms": 0.785999983549118,
+          "top_files": [],
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        "vector": {
+          "top_score": 0.7032277584075928,
+          "latency_ms": 76.31700000166893,
+          "top_files": [
+            "qmd://openclaw-memory-dir/2026-06-09.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-09.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-10.md",
+            "qmd://openclaw-memory-dir/2026-06-11.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-11.md",
+            "qmd://openclaw-memory-dir/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-15.md",
+            "qmd://openclaw-memory-dir/2026-06-16.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-16.md",
+            "qmd://openclaw-memory-dir/2026-06-17.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        "hybrid": {
+          "top_score": 1,
+          "latency_ms": 93455.80400002003,
+          "top_files": [
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-18.md",
+            "qmd://openclaw-memory-dir/2026-06-09.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-09.md",
+            "qmd://openclaw-memory-dir/2026-06-17.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-16.md",
+            "qmd://openclaw-memory-dir/2026-06-18.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-10.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-17.md",
+            "qmd://openclaw-memory-dir/2026-06-16.md",
+            "qmd://openclaw-memory-dir/2026-06-11.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 0.5,
+          "f1": 0,
+          "hit": false
+        },
+        "full": {
+          "top_score": 0.8766293633066838,
+          "latency_ms": 30902.65499997139,
+          "top_files": [
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-18.md",
+            "qmd://openclaw-memory-dir/2026-06-09.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-09.md",
+            "qmd://openclaw-memory-dir/2026-06-17.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-11.md",
+            "qmd://openclaw-memory-dir/2026-06-20.md",
+            "qmd://openclaw-memory-dir/2026-06-19.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-20.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-19.md",
+            "qmd://openclaw-memory-dir/2026-06-12.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 0.5,
+          "f1": 0,
+          "hit": false
+        }
+      }
+    },
+    {
+      "id": "cross-setup",
+      "type": "cross-domain",
+      "query": "the very first end-to-end OpenClaw assistant setup with the core42 provider",
+      "expected_files": [
+        "2026-06-09.md"
+      ],
+      "stages": {
+        "bm25": {
+          "top_score": 0,
+          "latency_ms": 0.6739999949932098,
+          "top_files": [],
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        "vector": {
+          "top_score": 0.7030530571937561,
+          "latency_ms": 84.46000000834465,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/openclaw-on-mairp-setup.md",
+            "qmd://openclaw-memory-dir/2026-06-09.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-09.md",
+            "qmd://openclaw-memory-root/MEMORY.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-11.md",
+            "qmd://openclaw-memory-dir/2026-06-11.md",
+            "qmd://openclaw-memory-dir/2026-06-10.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-10.md",
+            "qmd://openclaw-memory-dir/2026-06-14.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-14.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 0.5,
+          "f1": 0,
+          "hit": false
+        },
+        "hybrid": {
+          "top_score": 1,
+          "latency_ms": 12568.219000011683,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/openclaw-on-mairp-setup.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-16.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-11.md",
+            "qmd://openclaw-memory-dir/2026-06-11.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-17.md",
+            "qmd://openclaw-memory-dir/2026-06-16.md",
+            "qmd://openclaw-memory-dir/2026-06-09.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-09.md",
+            "qmd://openclaw-memory-root/MEMORY.md",
+            "qmd://openclaw-memory-dir/2026-06-10.md"
+          ],
+          "recall_at_3": 0,
+          "mrr": 0.14285714285714285,
+          "f1": 0,
+          "hit": false
+        },
+        "full": {
+          "top_score": 0.9327515156550299,
+          "latency_ms": 41803.16200000048,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/openclaw-on-mairp-setup.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-16.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-10.md",
+            "qmd://openclaw-memory-dir/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-15.md",
+            "qmd://openclaw-memory-dir/2026-06-14.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://openclaw-memory-dir/2026-06-28.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-28.md"
+          ],
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        }
+      }
+    },
+    {
+      "id": "cross-obsidian",
+      "type": "cross-domain",
+      "query": "the Obsidian memory wiki vault bridged over QMD",
+      "expected_files": [
+        "2026-06-17.md"
+      ],
+      "stages": {
+        "bm25": {
+          "top_score": 0.9484476003825135,
+          "latency_ms": 0.6759999990463257,
+          "top_files": [
+            "qmd://openclaw-memory-root/MEMORY.md"
+          ],
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        "vector": {
+          "top_score": 0.5587234199047089,
+          "latency_ms": 109.73600000143051,
+          "top_files": [
+            "qmd://openclaw-memory-dir/2026-06-17.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-17.md",
+            "qmd://openclaw-memory-dir/2026-06-21.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-21.md",
+            "qmd://openclaw-memory-dir/2026-06-19.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-19.md",
+            "qmd://openclaw-memory-root/MEMORY.md",
+            "qmd://openclaw-memory-dir/2026-06-26.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-26.md",
+            "qmd://openclaw-memory-dir/2026-06-27.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 1,
+          "f1": 1,
+          "hit": true
+        },
+        "hybrid": {
+          "top_score": 1,
+          "latency_ms": 100.03200000524521,
+          "top_files": [
+            "qmd://openclaw-memory-root/MEMORY.md",
+            "qmd://openclaw-memory-dir/2026-06-17.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-17.md",
+            "qmd://openclaw-memory-dir/2026-06-21.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-21.md",
+            "qmd://openclaw-memory-dir/2026-06-19.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-19.md",
+            "qmd://openclaw-memory-dir/2026-06-26.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-26.md",
+            "qmd://openclaw-memory-dir/2026-06-27.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 0.5,
+          "f1": 0,
+          "hit": false
+        },
+        "full": {
+          "top_score": 0.932643782657591,
+          "latency_ms": 23599.77699998021,
+          "top_files": [
+            "qmd://openclaw-memory-root/MEMORY.md",
+            "qmd://openclaw-memory-dir/2026-06-17.md",
+            "qmd://claude-memory-dir/infra/claude-qmd-memory.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-17.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-27.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-18.md",
+            "qmd://openclaw-memory-dir/2026-06-21.md",
+            "qmd://openclaw-memory-dir/2026-06-20.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-20.md",
+            "qmd://openclaw-memory-dir/2026-06-12.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 0.5,
+          "f1": 0,
+          "hit": false
+        }
+      }
+    },
+    {
+      "id": "cross-cron",
+      "type": "cross-domain",
+      "query": "scheduled cron automation agent inside OpenClaw",
+      "expected_files": [
+        "2026-06-15.md"
+      ],
+      "stages": {
+        "bm25": {
+          "top_score": 0.9029383455983406,
+          "latency_ms": 1.2360000014305115,
+          "top_files": [
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-17.md",
+            "qmd://openclaw-memory-dir/2026-06-17.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-16.md",
+            "qmd://openclaw-memory-dir/2026-06-16.md"
+          ],
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        "vector": {
+          "top_score": 0.6708531677722931,
+          "latency_ms": 86.6089999973774,
+          "top_files": [
+            "qmd://claude-memory-dir/infra/portfolio-sync-automation.md",
+            "qmd://openclaw-memory-dir/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-15.md",
+            "qmd://claude-memory-dir/infra/openclaw-on-mairp-setup.md",
+            "qmd://openclaw-memory-dir/2026-06-16.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-16.md",
+            "qmd://openclaw-memory-dir/2026-06-11.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-11.md",
+            "qmd://openclaw-memory-dir/2026-06-10.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-10.md"
+          ],
+          "recall_at_3": 1,
+          "mrr": 0.5,
+          "f1": 0,
+          "hit": false
+        },
+        "hybrid": {
+          "top_score": 1,
+          "latency_ms": 11518.662999987602,
+          "top_files": [
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-17.md",
+            "qmd://claude-memory-dir/infra/openclaw-on-mairp-setup.md",
+            "qmd://claude-memory-dir/infra/portfolio-sync-automation.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-16.md",
+            "qmd://openclaw-memory-dir/2026-06-17.md",
+            "qmd://openclaw-memory-dir/2026-06-16.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-23.md",
+            "qmd://openclaw-memory-dir/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-15.md",
+            "qmd://claude-memory-dir/infra/agent-observability-stack.md"
+          ],
+          "recall_at_3": 0,
+          "mrr": 0.125,
+          "f1": 0,
+          "hit": false
+        },
+        "full": {
+          "top_score": 0.931635084889839,
+          "latency_ms": 27394.76399999857,
+          "top_files": [
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-17.md",
+            "qmd://claude-memory-dir/infra/openclaw-on-mairp-setup.md",
+            "qmd://openclaw-memory-dir/2026-06-23.md",
+            "qmd://claude-memory-dir/infra/linky-linkedin-agent.md",
+            "qmd://openclaw-memory-dir/2026-06-09.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-09.md",
+            "qmd://claude-memory-root/MEMORY.md",
+            "qmd://claude-memory-dir/MEMORY.md",
+            "qmd://claude-memory-dir/infra/openclaw-exec-approval-shell-substitution.md",
+            "qmd://openclaw-memory-root/MEMORY.md"
+          ],
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        }
+      }
+    },
+    {
+      "id": "cross-promotion",
+      "type": "cross-domain",
+      "query": "promoting short-term memory entries into long-term memory",
+      "expected_files": [
+        "2026-06-21.md"
+      ],
+      "stages": {
+        "bm25": {
+          "top_score": 0.8706061843581493,
+          "latency_ms": 1.49099999666214,
+          "top_files": [
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-15.md",
+            "qmd://openclaw-memory-dir/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-16.md",
+            "qmd://openclaw-memory-dir/2026-06-16.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-17.md",
+            "qmd://openclaw-memory-dir/2026-06-17.md"
+          ],
+          "recall_at_3": 0,
+          "mrr": 0,
+          "f1": 0,
+          "hit": false
+        },
+        "vector": {
+          "top_score": 0.5365709662437439,
+          "latency_ms": 87.75599998235703,
+          "top_files": [
+            "qmd://openclaw-memory-dir/2026-06-20.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-20.md",
+            "qmd://openclaw-memory-dir/2026-06-17.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-17.md",
+            "qmd://openclaw-memory-dir/2026-06-21.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-21.md",
+            "qmd://openclaw-memory-dir/2026-06-26.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-26.md",
+            "qmd://openclaw-memory-dir/2026-06-28.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-28.md"
+          ],
+          "recall_at_3": 0,
+          "mrr": 0.2,
+          "f1": 0,
+          "hit": false
+        },
+        "hybrid": {
+          "top_score": 1,
+          "latency_ms": 13964.523000001907,
+          "top_files": [
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-17.md",
+            "qmd://openclaw-memory-dir/2026-06-17.md",
+            "qmd://openclaw-memory-dir/2026-06-20.md",
+            "qmd://openclaw-memory-dir/2026-06-26.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-20.md",
+            "qmd://openclaw-memory-dir/2026-06-28.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-26.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-15.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-19.md",
+            "qmd://openclaw-memory-dir/2026-06-21.md"
+          ],
+          "recall_at_3": 0,
+          "mrr": 0.1,
+          "f1": 0,
+          "hit": false
+        },
+        "full": {
+          "top_score": 0.8760848706596781,
+          "latency_ms": 42881.532000005245,
+          "top_files": [
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-17.md",
+            "qmd://openclaw-memory-dir/2026-06-17.md",
+            "qmd://openclaw-memory-dir/dreaming/deep/2026-06-09.md",
+            "qmd://openclaw-memory-dir/2026-06-15.md",
+            "qmd://openclaw-memory-dir/2026-06-20.md",
+            "qmd://openclaw-memory-dir/2026-06-26.md",
+            "qmd://openclaw-memory-dir/2026-06-27.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-21.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-27.md",
+            "qmd://openclaw-memory-dir/dreaming/light/2026-06-15.md"
+          ],
+          "recall_at_3": 0,
+          "mrr": 0.125,
+          "f1": 0,
+          "hit": false
+        }
+      }
+    }
+  ]
+}

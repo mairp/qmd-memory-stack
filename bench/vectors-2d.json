@@ -1,0 +1,1302 @@
+[
+  {
+    "label": "claude-memory-dir/MEMORY.md",
+    "kind": "doc",
+    "collection": "claude-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": 0.4618722304478179,
+    "y": 0.12061494798624108
+  },
+  {
+    "label": "claude-memory-dir/feedback/git-commit-identity-and-signoff.md",
+    "kind": "doc",
+    "collection": "claude-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": 0.4473132092976214,
+    "y": -0.1103124827099791
+  },
+  {
+    "label": "claude-memory-dir/feedback/prefix-replies-with-pipe.md",
+    "kind": "doc",
+    "collection": "claude-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": 0.3639629969424931,
+    "y": -0.012682182086646218
+  },
+  {
+    "label": "claude-memory-dir/infra/agent-observability-stack.md",
+    "kind": "doc",
+    "collection": "claude-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": 0.4624156472944578,
+    "y": -0.07754386689162546
+  },
+  {
+    "label": "claude-memory-dir/infra/claude-kanban-workflow.md",
+    "kind": "doc",
+    "collection": "claude-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": 0.3903616203781064,
+    "y": -0.11765166391140491
+  },
+  {
+    "label": "claude-memory-dir/infra/claude-qmd-memory.md",
+    "kind": "doc",
+    "collection": "claude-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": 0.11322166139412258,
+    "y": 0.15883021689122043
+  },
+  {
+    "label": "claude-memory-dir/infra/compass-stage-gateway-and-cc-shim.md",
+    "kind": "doc",
+    "collection": "claude-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": 0.38995265013840735,
+    "y": 0.11254242392889267
+  },
+  {
+    "label": "claude-memory-dir/infra/core42-compass-capabilities.md",
+    "kind": "doc",
+    "collection": "claude-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": 0.2548547145146583,
+    "y": 0.1590986705746641
+  },
+  {
+    "label": "claude-memory-dir/infra/cws-yangsuite-vm.md",
+    "kind": "doc",
+    "collection": "claude-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": 0.4879968670629399,
+    "y": -0.10849714582756229
+  },
+  {
+    "label": "claude-memory-dir/infra/docker-egress-firewall.md",
+    "kind": "doc",
+    "collection": "claude-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": 0.527783335495958,
+    "y": -0.1595615649201719
+  },
+  {
+    "label": "claude-memory-dir/infra/dualboot-box-ssh.md",
+    "kind": "doc",
+    "collection": "claude-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": 0.44497480296373393,
+    "y": -0.16383920214905748
+  },
+  {
+    "label": "claude-memory-dir/infra/fleet-control-plane.md",
+    "kind": "doc",
+    "collection": "claude-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": 0.4125273578206518,
+    "y": -0.0929121765422328
+  },
+  {
+    "label": "claude-memory-dir/infra/kanban-netops-integration.md",
+    "kind": "doc",
+    "collection": "claude-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": 0.4315745735940099,
+    "y": -0.13518423314111247
+  },
+  {
+    "label": "claude-memory-dir/infra/linky-linkedin-agent.md",
+    "kind": "doc",
+    "collection": "claude-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": 0.3222363853068661,
+    "y": -0.018456757462380766
+  },
+  {
+    "label": "claude-memory-dir/infra/local-arc-inference-qwen3.md",
+    "kind": "doc",
+    "collection": "claude-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": 0.31346493182593765,
+    "y": 0.09543688478779631
+  },
+  {
+    "label": "claude-memory-dir/infra/openclaw-exec-approval-shell-substitution.md",
+    "kind": "doc",
+    "collection": "claude-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": 0.41003357738037177,
+    "y": -0.054098543679037506
+  },
+  {
+    "label": "claude-memory-dir/infra/openclaw-on-mairp-setup.md",
+    "kind": "doc",
+    "collection": "claude-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": 0.3503116324462868,
+    "y": 0.15221607281969307
+  },
+  {
+    "label": "claude-memory-dir/infra/portfolio-sync-automation.md",
+    "kind": "doc",
+    "collection": "claude-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": 0.4255715011386264,
+    "y": -0.05852310910700488
+  },
+  {
+    "label": "claude-memory-dir/projects/digital-twin-career-agent.md",
+    "kind": "doc",
+    "collection": "claude-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": 0.35988720038339944,
+    "y": -0.05630352728728797
+  },
+  {
+    "label": "claude-memory-dir/projects/public-agent-demo-repos.md",
+    "kind": "doc",
+    "collection": "claude-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": 0.4414439366197125,
+    "y": -0.045245658484905915
+  },
+  {
+    "label": "claude-memory-root/MEMORY.md",
+    "kind": "doc",
+    "collection": "claude-memory-root",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": 0.4618722304478179,
+    "y": 0.12061494798624108
+  },
+  {
+    "label": "openclaw-memory-dir/2026-06-09.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": 0.1388564361169336,
+    "y": 0.2664564144876654
+  },
+  {
+    "label": "openclaw-memory-dir/2026-06-10.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": 0.04624793015442986,
+    "y": 0.20252889617554773
+  },
+  {
+    "label": "openclaw-memory-dir/2026-06-11.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.12704665388500808,
+    "y": 0.24956311054194874
+  },
+  {
+    "label": "openclaw-memory-dir/2026-06-12.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.17008817395605447,
+    "y": 0.11939364516080733
+  },
+  {
+    "label": "openclaw-memory-dir/2026-06-13.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.27804580019606395,
+    "y": 0.1988690467661671
+  },
+  {
+    "label": "openclaw-memory-dir/2026-06-14.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.18013844107290633,
+    "y": 0.2830215080362304
+  },
+  {
+    "label": "openclaw-memory-dir/2026-06-15.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.24895922465428483,
+    "y": 0.26006168644171407
+  },
+  {
+    "label": "openclaw-memory-dir/2026-06-16.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.04576593649819943,
+    "y": 0.2202065061339684
+  },
+  {
+    "label": "openclaw-memory-dir/2026-06-17.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.27550366750357336,
+    "y": 0.2457247226366536
+  },
+  {
+    "label": "openclaw-memory-dir/2026-06-18.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.32727153644644424,
+    "y": 0.23319506734041598
+  },
+  {
+    "label": "openclaw-memory-dir/2026-06-19.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.3184489955560138,
+    "y": 0.2242049517140992
+  },
+  {
+    "label": "openclaw-memory-dir/2026-06-20.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.32880218674842315,
+    "y": 0.2565551346657065
+  },
+  {
+    "label": "openclaw-memory-dir/2026-06-21.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.32244726590286055,
+    "y": 0.1755987107659615
+  },
+  {
+    "label": "openclaw-memory-dir/2026-06-22.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.3170565998028591,
+    "y": 0.1468576894939262
+  },
+  {
+    "label": "openclaw-memory-dir/2026-06-23.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.351904265477477,
+    "y": 0.18119487503760703
+  },
+  {
+    "label": "openclaw-memory-dir/2026-06-24.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.28108653073609957,
+    "y": 0.14245765861177678
+  },
+  {
+    "label": "openclaw-memory-dir/2026-06-25.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.2674607656107679,
+    "y": 0.23809733236716665
+  },
+  {
+    "label": "openclaw-memory-dir/2026-06-26.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.15001484777489787,
+    "y": 0.12771780605099853
+  },
+  {
+    "label": "openclaw-memory-dir/2026-06-27.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.2484163957982212,
+    "y": 0.139408694544537
+  },
+  {
+    "label": "openclaw-memory-dir/2026-06-28.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.2981039006328432,
+    "y": 0.16814966462007694
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/deep/2026-06-09.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.29985074687026503,
+    "y": -0.3535404458554805
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/deep/2026-06-10.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.3710333473191182,
+    "y": -0.5455240739867906
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/deep/2026-06-11.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.3710333473191182,
+    "y": -0.5455240739867906
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/deep/2026-06-12.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.37812933217560624,
+    "y": -0.5675151343958776
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/deep/2026-06-13.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.37677108722189445,
+    "y": -0.5638838122878187
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/deep/2026-06-14.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.37345821590017614,
+    "y": -0.5653709688991195
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/deep/2026-06-15.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.37639773104350305,
+    "y": -0.5513498307266659
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/deep/2026-06-16.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.368848816686922,
+    "y": -0.5675137977422187
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/deep/2026-06-17.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.3697386753448932,
+    "y": -0.5675610979261462
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/deep/2026-06-18.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.3716019640586953,
+    "y": -0.5677528025265661
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/deep/2026-06-19.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.3716019640586953,
+    "y": -0.5677528025265661
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/deep/2026-06-20.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.3716019640586953,
+    "y": -0.5677528025265661
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/deep/2026-06-21.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.3716019640586953,
+    "y": -0.5677528025265661
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/deep/2026-06-22.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.3716019640586953,
+    "y": -0.5677528025265661
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/deep/2026-06-23.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.3716019640586953,
+    "y": -0.5677528025265661
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/deep/2026-06-24.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.3716019640586953,
+    "y": -0.5677528025265661
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/deep/2026-06-25.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.3716019640586953,
+    "y": -0.5677528025265661
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/deep/2026-06-26.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.3716019640586953,
+    "y": -0.5677528025265661
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/deep/2026-06-27.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.3716019640586953,
+    "y": -0.5677528025265661
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/deep/2026-06-28.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.3716019640586953,
+    "y": -0.5677528025265661
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/light/2026-06-09.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": 0.16221666671554738,
+    "y": 0.15917089860105713
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/light/2026-06-10.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": 0.08595973655389501,
+    "y": 0.16808168141871568
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/light/2026-06-11.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.13356057862435333,
+    "y": 0.24171866026426822
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/light/2026-06-12.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.16491856824157602,
+    "y": 0.1066327042313946
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/light/2026-06-13.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.31043818192703554,
+    "y": 0.2052785645847272
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/light/2026-06-14.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.18127578072624745,
+    "y": 0.26830255298809824
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/light/2026-06-15.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.24414084291370608,
+    "y": 0.27223763013052016
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/light/2026-06-16.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": 0.001292984396463439,
+    "y": 0.21626533516598345
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/light/2026-06-17.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.27157032239841816,
+    "y": 0.2614199106040702
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/light/2026-06-18.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.341812149940789,
+    "y": 0.20462766561570625
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/light/2026-06-19.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.32244711277101007,
+    "y": 0.2025922923329117
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/light/2026-06-20.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.3319397038057295,
+    "y": 0.232207647354789
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/light/2026-06-21.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.30610222289036804,
+    "y": 0.16603246734161584
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/light/2026-06-22.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.301549503588719,
+    "y": 0.15273996255732114
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/light/2026-06-23.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.3268652147207176,
+    "y": 0.21167088808511714
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/light/2026-06-24.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.26810310850262303,
+    "y": 0.11467420945187283
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/light/2026-06-25.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.2705210439381371,
+    "y": 0.23020297912122045
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/light/2026-06-26.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.1977256280770259,
+    "y": 0.15201361114204903
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/light/2026-06-27.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.23082964104317943,
+    "y": 0.12201233146351255
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/light/2026-06-28.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.25291648734777494,
+    "y": 0.11261673492717247
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/rem/2026-06-09.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.11086822374812254,
+    "y": 0.3036595485884854
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/rem/2026-06-10.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.17802530518012044,
+    "y": 0.2873243793842016
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/rem/2026-06-11.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.17829048395281955,
+    "y": 0.28757714266325424
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/rem/2026-06-12.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.1828131896400817,
+    "y": 0.3035726017433375
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/rem/2026-06-13.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.1154429999660755,
+    "y": 0.3413323874862913
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/rem/2026-06-14.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.13348640886402538,
+    "y": 0.3463324557750306
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/rem/2026-06-15.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.12562866366762435,
+    "y": 0.3503503939435181
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/rem/2026-06-16.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.12562866366762435,
+    "y": 0.3503503939435181
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/rem/2026-06-17.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.12562866366762435,
+    "y": 0.3503503939435181
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/rem/2026-06-18.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.12562866366762435,
+    "y": 0.3503503939435181
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/rem/2026-06-19.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.20809035624723726,
+    "y": 0.2613599748784002
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/rem/2026-06-20.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.16393486192722415,
+    "y": 0.29727143247451454
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/rem/2026-06-21.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.1557063087433385,
+    "y": 0.30043804588363254
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/rem/2026-06-22.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.17045796312231953,
+    "y": 0.31581128182857
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/rem/2026-06-23.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.17543255410802897,
+    "y": 0.3101563011225255
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/rem/2026-06-24.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.16101684025829105,
+    "y": 0.31735046497141456
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/rem/2026-06-25.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.17820814181661093,
+    "y": 0.325473894320988
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/rem/2026-06-26.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.15363508362544348,
+    "y": 0.35574689111444824
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/rem/2026-06-27.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.24101284026558048,
+    "y": 0.28929860742432767
+  },
+  {
+    "label": "openclaw-memory-dir/dreaming/rem/2026-06-28.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-dir",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": -0.2410843504155431,
+    "y": 0.24689608557652967
+  },
+  {
+    "label": "openclaw-memory-root/MEMORY.md",
+    "kind": "doc",
+    "collection": "openclaw-memory-root",
+    "type": "doc",
+    "tier_reached": "",
+    "hit": null,
+    "x": 0.17552191825822502,
+    "y": 0.22565341778565215
+  },
+  {
+    "label": "exact-yangsuite",
+    "kind": "query",
+    "collection": "query",
+    "type": "exact",
+    "tier_reached": "bm25",
+    "hit": true,
+    "x": 0.48930786017156924,
+    "y": -0.13817016283895392
+  },
+  {
+    "label": "exact-firewall",
+    "kind": "query",
+    "collection": "query",
+    "type": "exact",
+    "tier_reached": "vector",
+    "hit": true,
+    "x": 0.5086543761159811,
+    "y": -0.17730229314905913
+  },
+  {
+    "label": "exact-fleet",
+    "kind": "query",
+    "collection": "query",
+    "type": "exact",
+    "tier_reached": "vector",
+    "hit": true,
+    "x": 0.49283022584235586,
+    "y": -0.20284235857639507
+  },
+  {
+    "label": "exact-kanban-ports",
+    "kind": "query",
+    "collection": "query",
+    "type": "exact",
+    "tier_reached": "vector",
+    "hit": true,
+    "x": 0.4111624861941106,
+    "y": -0.16993545540184166
+  },
+  {
+    "label": "exact-shim",
+    "kind": "query",
+    "collection": "query",
+    "type": "exact",
+    "tier_reached": "bm25",
+    "hit": true,
+    "x": 0.4707758152677784,
+    "y": -0.151752401492953
+  },
+  {
+    "label": "semantic-pipe",
+    "kind": "query",
+    "collection": "query",
+    "type": "semantic",
+    "tier_reached": "vector",
+    "hit": false,
+    "x": 0.3062076354935317,
+    "y": -0.0420078468374465
+  },
+  {
+    "label": "semantic-commit",
+    "kind": "query",
+    "collection": "query",
+    "type": "semantic",
+    "tier_reached": "bm25",
+    "hit": true,
+    "x": 0.4542578586375297,
+    "y": -0.0957215157930002
+  },
+  {
+    "label": "semantic-observability",
+    "kind": "query",
+    "collection": "query",
+    "type": "semantic",
+    "tier_reached": "vector",
+    "hit": true,
+    "x": 0.4582975586571012,
+    "y": -0.09240152221881624
+  },
+  {
+    "label": "semantic-approval",
+    "kind": "query",
+    "collection": "query",
+    "type": "semantic",
+    "tier_reached": "vector",
+    "hit": false,
+    "x": 0.373367022343984,
+    "y": -0.1676705588315331
+  },
+  {
+    "label": "semantic-chatbot",
+    "kind": "query",
+    "collection": "query",
+    "type": "semantic",
+    "tier_reached": "vector",
+    "hit": true,
+    "x": 0.41645450497708747,
+    "y": -0.1738344664753174
+  },
+  {
+    "label": "semantic-linkedin",
+    "kind": "query",
+    "collection": "query",
+    "type": "semantic",
+    "tier_reached": "bm25",
+    "hit": true,
+    "x": 0.44611652626029535,
+    "y": -0.19416020987952698
+  },
+  {
+    "label": "semantic-embeddings",
+    "kind": "query",
+    "collection": "query",
+    "type": "semantic",
+    "tier_reached": "bm25",
+    "hit": false,
+    "x": 0.322109110538342,
+    "y": 0.0812173297683637
+  },
+  {
+    "label": "semantic-dualboot",
+    "kind": "query",
+    "collection": "query",
+    "type": "semantic",
+    "tier_reached": "vector",
+    "hit": true,
+    "x": 0.4222640835338925,
+    "y": -0.18708354393248078
+  },
+  {
+    "label": "topical-compass",
+    "kind": "query",
+    "collection": "query",
+    "type": "topical",
+    "tier_reached": "bm25",
+    "hit": true,
+    "x": 0.4332803139390112,
+    "y": -0.026045672506101722
+  },
+  {
+    "label": "topical-kanban",
+    "kind": "query",
+    "collection": "query",
+    "type": "topical",
+    "tier_reached": "vector",
+    "hit": true,
+    "x": 0.40954778878208686,
+    "y": -0.21978654384632093
+  },
+  {
+    "label": "topical-openclaw-agents",
+    "kind": "query",
+    "collection": "query",
+    "type": "topical",
+    "tier_reached": "bm25",
+    "hit": false,
+    "x": 0.4336229273814464,
+    "y": -0.030624730320516876
+  },
+  {
+    "label": "topical-arc-gpu",
+    "kind": "query",
+    "collection": "query",
+    "type": "topical",
+    "tier_reached": "vector",
+    "hit": true,
+    "x": 0.36250838242935535,
+    "y": 0.00011680255781610605
+  },
+  {
+    "label": "topical-public-repos",
+    "kind": "query",
+    "collection": "query",
+    "type": "topical",
+    "tier_reached": "vector",
+    "hit": true,
+    "x": 0.4287353438619058,
+    "y": -0.15367236740936838
+  },
+  {
+    "label": "alias-twin",
+    "kind": "query",
+    "collection": "query",
+    "type": "alias",
+    "tier_reached": "bm25",
+    "hit": true,
+    "x": 0.3847508990475385,
+    "y": -0.1610767574805728
+  },
+  {
+    "label": "alias-relay",
+    "kind": "query",
+    "collection": "query",
+    "type": "alias",
+    "tier_reached": "vector",
+    "hit": true,
+    "x": 0.35054823597005214,
+    "y": -0.17155111622241903
+  },
+  {
+    "label": "alias-duby",
+    "kind": "query",
+    "collection": "query",
+    "type": "alias",
+    "tier_reached": "bm25",
+    "hit": true,
+    "x": 0.3194968619819996,
+    "y": -0.22709934367905008
+  },
+  {
+    "label": "alias-repos",
+    "kind": "query",
+    "collection": "query",
+    "type": "alias",
+    "tier_reached": "vector",
+    "hit": true,
+    "x": 0.3388344042812239,
+    "y": -0.15599286310477367
+  },
+  {
+    "label": "alias-portfolio",
+    "kind": "query",
+    "collection": "query",
+    "type": "alias",
+    "tier_reached": "vector",
+    "hit": true,
+    "x": 0.3166373109710852,
+    "y": -0.02123856029002865
+  },
+  {
+    "label": "cross-whatsapp",
+    "kind": "query",
+    "collection": "query",
+    "type": "cross-domain",
+    "tier_reached": "vector",
+    "hit": true,
+    "x": 0.36384493576804033,
+    "y": 0.025978497069590566
+  },
+  {
+    "label": "cross-setup",
+    "kind": "query",
+    "collection": "query",
+    "type": "cross-domain",
+    "tier_reached": "vector",
+    "hit": false,
+    "x": 0.4186590622602347,
+    "y": 0.05173126104616353
+  },
+  {
+    "label": "cross-obsidian",
+    "kind": "query",
+    "collection": "query",
+    "type": "cross-domain",
+    "tier_reached": "bm25",
+    "hit": true,
+    "x": 0.1882766337311222,
+    "y": -0.057807160217217386
+  },
+  {
+    "label": "cross-cron",
+    "kind": "query",
+    "collection": "query",
+    "type": "cross-domain",
+    "tier_reached": "bm25",
+    "hit": false,
+    "x": 0.41541267881970095,
+    "y": -0.06811906781489306
+  },
+  {
+    "label": "cross-promotion",
+    "kind": "query",
+    "collection": "query",
+    "type": "cross-domain",
+    "tier_reached": "bm25",
+    "hit": false,
+    "x": -0.0035088275589450495,
+    "y": -0.1050436970693275
+  }
+]

@@ -1,0 +1,234 @@
+{
+  "description": "QMD retrieval gold set for evaluating the proposed adaptive grading/retry wrapper. ~28 queries across 5 types, over the live Claude memory + read-only OpenClaw mirror. No global collection is set, so every query searches the full index (this exercises cross-collection routing). expected_files are collection-stripped relative paths (the bench normalizes qmd:// URIs by dropping the collection prefix).",
+  "version": 1,
+  "queries": [
+    {
+      "id": "exact-yangsuite",
+      "query": "YANGSuite VM 101 Cisco port 8480",
+      "type": "exact",
+      "description": "Unambiguous keywords present verbatim in the doc; BM25 should win.",
+      "expected_files": ["infra/cws-yangsuite-vm.md"],
+      "expected_in_top_k": 1
+    },
+    {
+      "id": "exact-firewall",
+      "query": "setup-firewall.sh FORWARD flush docker egress",
+      "type": "exact",
+      "description": "Literal script name + flag; BM25 territory.",
+      "expected_files": ["infra/docker-egress-firewall.md"],
+      "expected_in_top_k": 1
+    },
+    {
+      "id": "exact-fleet",
+      "query": "fleet.sh fleet.service boot orchestrator",
+      "type": "exact",
+      "description": "Exact filenames/identifiers.",
+      "expected_files": ["infra/fleet-control-plane.md"],
+      "expected_in_top_k": 1
+    },
+    {
+      "id": "exact-kanban-ports",
+      "query": "kanban Hono SQLite API 3002 Next.js 3001",
+      "type": "exact",
+      "description": "Distinctive port numbers + stack names.",
+      "expected_files": ["infra/kanban-netops-integration.md"],
+      "expected_in_top_k": 1
+    },
+    {
+      "id": "exact-shim",
+      "query": "cc-compass-shim port 8088",
+      "type": "exact",
+      "description": "Exact service name + port.",
+      "expected_files": ["infra/compass-stage-gateway-and-cc-shim.md"],
+      "expected_in_top_k": 1
+    },
+
+    {
+      "id": "semantic-pipe",
+      "query": "how should I start every reply I send to Marlon",
+      "type": "semantic",
+      "description": "Paraphrase of the leading-pipe preference; no shared keywords with the doc.",
+      "expected_files": ["feedback/prefix-replies-with-pipe.md"],
+      "expected_in_top_k": 1
+    },
+    {
+      "id": "semantic-commit",
+      "query": "which email address and signoff do I use when authoring git commits",
+      "type": "semantic",
+      "description": "Intent match to commit identity preference.",
+      "expected_files": ["feedback/git-commit-identity-and-signoff.md"],
+      "expected_in_top_k": 1
+    },
+    {
+      "id": "semantic-observability",
+      "query": "where do I view dashboards, metrics and traces for the agent fleet",
+      "type": "semantic",
+      "description": "Describes the function, not the tool names.",
+      "expected_files": ["infra/agent-observability-stack.md"],
+      "expected_in_top_k": 1
+    },
+    {
+      "id": "semantic-approval",
+      "query": "why does a command ask for permission even though its path is allowlisted",
+      "type": "semantic",
+      "description": "Describes the shell-substitution exec-approval gotcha without naming it.",
+      "expected_files": ["infra/openclaw-exec-approval-shell-substitution.md"],
+      "expected_in_top_k": 1
+    },
+    {
+      "id": "semantic-chatbot",
+      "query": "the secure public assistant on my personal portfolio website",
+      "type": "semantic",
+      "description": "Functional description of the career chatbot.",
+      "expected_files": ["projects/digital-twin-career-agent.md"],
+      "expected_in_top_k": 1
+    },
+    {
+      "id": "semantic-linkedin",
+      "query": "the agent that publishes professional updates for me",
+      "type": "semantic",
+      "description": "Paraphrase of the LinkedIn poster agent.",
+      "expected_files": ["infra/linky-linkedin-agent.md"],
+      "expected_in_top_k": 1
+    },
+    {
+      "id": "semantic-embeddings",
+      "query": "can the hosted gpt-5 model produce text embeddings",
+      "type": "semantic",
+      "description": "Semantic question whose answer (no embeddings) lives in the capabilities doc.",
+      "expected_files": ["infra/core42-compass-capabilities.md"],
+      "expected_in_top_k": 1
+    },
+    {
+      "id": "semantic-dualboot",
+      "query": "the machine where Windows and Ubuntu share a single IP address",
+      "type": "semantic",
+      "description": "Describes the dual-boot SSH split without keywords.",
+      "expected_files": ["infra/dualboot-box-ssh.md"],
+      "expected_in_top_k": 1
+    },
+
+    {
+      "id": "topical-compass",
+      "query": "Core42 Compass gateway setup and model capabilities",
+      "type": "topical",
+      "description": "Broad topic spanning two compass docs.",
+      "expected_files": ["infra/core42-compass-capabilities.md", "infra/compass-stage-gateway-and-cc-shim.md"],
+      "expected_in_top_k": 2
+    },
+    {
+      "id": "topical-kanban",
+      "query": "the kanban board system and how cards get worked",
+      "type": "topical",
+      "description": "Spans the kanban infra doc and the worker-workflow doc.",
+      "expected_files": ["infra/kanban-netops-integration.md", "infra/claude-kanban-workflow.md"],
+      "expected_in_top_k": 2
+    },
+    {
+      "id": "topical-openclaw-agents",
+      "query": "OpenClaw agents that post to social media and sync public content",
+      "type": "topical",
+      "description": "Spans the portfolio-sync and linkedin agents.",
+      "expected_files": ["infra/portfolio-sync-automation.md", "infra/linky-linkedin-agent.md"],
+      "expected_in_top_k": 2
+    },
+    {
+      "id": "topical-arc-gpu",
+      "query": "using the Intel Arc integrated GPU for local inference and embeddings",
+      "type": "topical",
+      "description": "Arc iGPU appears in both the local-inference doc and the qmd-memory GPU section.",
+      "expected_files": ["infra/local-arc-inference-qwen3.md", "infra/claude-qmd-memory.md"],
+      "expected_in_top_k": 2
+    },
+    {
+      "id": "topical-public-repos",
+      "query": "public sanitized demo repositories of my agents",
+      "type": "topical",
+      "description": "Demo-repos doc plus the linky agent it sanitizes.",
+      "expected_files": ["projects/public-agent-demo-repos.md", "infra/linky-linkedin-agent.md"],
+      "expected_in_top_k": 2
+    },
+
+    {
+      "id": "alias-twin",
+      "query": "my career digital twin",
+      "type": "alias",
+      "description": "Alias/codename for the portfolio chatbot.",
+      "expected_files": ["projects/digital-twin-career-agent.md"],
+      "expected_in_top_k": 1
+    },
+    {
+      "id": "alias-relay",
+      "query": "what does Relay use to drive the board",
+      "type": "alias",
+      "description": "Relay + kanban-cli alias; tests disambiguation against the workflow doc.",
+      "expected_files": ["infra/kanban-netops-integration.md"],
+      "expected_in_top_k": 1
+    },
+    {
+      "id": "alias-duby",
+      "query": "the duby litellm port conflict fix",
+      "type": "alias",
+      "description": "Internal codename 'duby' lives in the fleet doc.",
+      "expected_files": ["infra/fleet-control-plane.md"],
+      "expected_in_top_k": 1
+    },
+    {
+      "id": "alias-repos",
+      "query": "the kedin and havan repositories",
+      "type": "alias",
+      "description": "Repo aliases for the sanitized demo repos.",
+      "expected_files": ["projects/public-agent-demo-repos.md"],
+      "expected_in_top_k": 1
+    },
+    {
+      "id": "alias-portfolio",
+      "query": "the daily job that syncs mairp.ai and the chatbot knowledge base",
+      "type": "alias",
+      "description": "Disambiguation: should land on portfolio-sync, not the chatbot doc.",
+      "expected_files": ["infra/portfolio-sync-automation.md"],
+      "expected_in_top_k": 1
+    },
+
+    {
+      "id": "cross-whatsapp",
+      "query": "the WhatsApp Message Yourself self-chat channel for the assistant",
+      "type": "cross-domain",
+      "description": "OpenClaw-only fact; must route to the OpenClaw mirror (06-09 journal).",
+      "expected_files": ["2026-06-09.md"],
+      "expected_in_top_k": 1
+    },
+    {
+      "id": "cross-setup",
+      "query": "the very first end-to-end OpenClaw assistant setup with the core42 provider",
+      "type": "cross-domain",
+      "description": "Initial setup narrative in the OpenClaw mirror.",
+      "expected_files": ["2026-06-09.md"],
+      "expected_in_top_k": 1
+    },
+    {
+      "id": "cross-obsidian",
+      "query": "the Obsidian memory wiki vault bridged over QMD",
+      "type": "cross-domain",
+      "description": "OpenClaw-only wiki bridge (06-17 journal).",
+      "expected_files": ["2026-06-17.md"],
+      "expected_in_top_k": 1
+    },
+    {
+      "id": "cross-cron",
+      "query": "scheduled cron automation agent inside OpenClaw",
+      "type": "cross-domain",
+      "description": "OpenClaw cron-agent work (06-15 journal).",
+      "expected_files": ["2026-06-15.md"],
+      "expected_in_top_k": 1
+    },
+    {
+      "id": "cross-promotion",
+      "query": "promoting short-term memory entries into long-term memory",
+      "type": "cross-domain",
+      "description": "OpenClaw memory-promotion mechanism (06-21 journal).",
+      "expected_files": ["2026-06-21.md"],
+      "expected_in_top_k": 1
+    }
+  ]
+}
