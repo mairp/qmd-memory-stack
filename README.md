@@ -75,6 +75,21 @@ Useful flags:
  models: Qwen3-Embedding-0.6B · qmd-query-expansion-1.7B · Qwen3-Reranker-0.6B  (local GGUF, CPU/GPU)
 ```
 
+## Benchmark & vector-space visualization
+
+The [`bench/`](bench/) harness measures retrieval quality (recall@k / MRR / F1 / latency) across
+`bm25 / vector / hybrid / full` backends over a hand-built gold set, and evaluates an adaptive
+"grading/retry" escalation policy. It also projects the memory corpus + benchmark queries into 2D/3D
+(PCA of the Qwen3 embeddings) — docs colored by collection, queries by type (open marker = retrieval
+miss):
+
+![QMD Vector Space — 2D + 3D demo](bench/vector-space-demo.gif)
+
+> **Finding:** on this corpus plain **vector search wins** (recall@3 ≈ 0.82, ~100 ms) and *beats* the
+> expansion+rerank pipelines (≈ 0.77, ~22 s) — so a grading/retry wrapper isn't worth it. See
+> [`bench/report.md`](bench/report.md). Regenerate the viz with `node bench/embed-project.mjs` and the
+> demo GIF with `bench/render-demo.sh`; a live Grafana version ships as `bench/grafana/`.
+
 ## License
 
 MIT — see [LICENSE](LICENSE). No secrets or host-specific credentials are included; configure via flags

@@ -1,0 +1,5 @@
+# build intermediates for the demo GIF (regenerate with render-demo.sh)
+frames/
+vendor/
+render-frame.html
+frameplan.json
