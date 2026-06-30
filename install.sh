@@ -17,6 +17,7 @@ CLAUDE_HOME="${CLAUDE_HOME:-$HOME/.claude}"
 SETTINGS_JSON="${SETTINGS_JSON:-$CLAUDE_HOME/settings.json}"
 CLAUDE_JSON="${CLAUDE_JSON:-$HOME/.claude.json}"
 WANT_GPU=1
+FORCE_IGPU=0
 WITH_OPENCLAW=0
 MEM_EXPLICIT="${MEM_EXPLICIT:-0}"
 MODEL_EMBED="${MODEL_EMBED:-hf:Qwen/Qwen3-Embedding-0.6B-GGUF/Qwen3-Embedding-0.6B-Q8_0.gguf}"
@@ -31,6 +32,8 @@ Usage: ./install.sh [options]
   --memory-dir DIR    Claude auto-memory dir to index   (default: derived from \$PWD)
   --settings FILE     Claude settings.json              (default: \$HOME/.claude/settings.json)
   --no-gpu            force CPU mode (skip GPU enablement)
+  --igpu              force the integrated GPU (Vulkan) even if a discrete NVIDIA card is present, and
+                      pin qmd's Vulkan loader to the iGPU ICD (reserves the dGPU for, e.g., inference)
   --with-openclaw     also add Claude memory read-only into OpenClaw's index (symmetric share)
   --dry-run           print actions, change nothing
   -h, --help
@@ -43,6 +46,7 @@ while [ $# -gt 0 ]; do
     --memory-dir) MEMORY_DIR="$2"; MEM_EXPLICIT=1; shift 2 ;;
     --settings) SETTINGS_JSON="$2"; shift 2 ;;
     --no-gpu) WANT_GPU=0; shift ;;
+    --igpu) FORCE_IGPU=1; shift ;;
     --with-openclaw) WITH_OPENCLAW=1; shift ;;
     --dry-run) DRY_RUN=1; shift ;;
     -h|--help) usage; exit 0 ;;
