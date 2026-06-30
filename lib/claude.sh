@@ -15,6 +15,10 @@ install_scripts() {
   local fcpu=""
   [ "${GPU_ENABLED:-0}" = "1" ] || fcpu='export QMD_FORCE_CPU=1'
 
+  # Pin Vulkan to the iGPU's ICD when set (keeps qmd off a discrete card reserved for inference).
+  local vkicd=""
+  [ -n "${VK_ICD_PIN:-}" ] && vkicd="export VK_ICD_FILENAMES=\"$VK_ICD_PIN\"; export VK_DRIVER_FILES=\"$VK_ICD_PIN\""
+
   local s
   for s in claude-recall.sh reindex.sh hook-userpromptsubmit.sh hook-posttooluse.sh hook-sessionstart.sh; do
     tmpl_fill "$REPO_DIR/scripts/$s" "$PREFIX/$s" \
@@ -22,7 +26,8 @@ install_scripts() {
       "QMD_BIN=$QMD_BIN" \
       "QMD_EMBED_MODEL=$QMD_EMBED_MODEL" \
       "MEMORY_DIR=$MEMORY_DIR" \
-      "FORCE_CPU_LINE=$fcpu"
+      "FORCE_CPU_LINE=$fcpu" \
+      "VK_ICD_LINE=$vkicd"
     run chmod 755 "$PREFIX/$s"
   done
 
@@ -59,7 +64,8 @@ merge_hooks() {
 register_mcp() {
   log "Registering qmd MCP server → $CLAUDE_JSON"
   local envjson
-  envjson="$(QMD_EMBED_MODEL="$QMD_EMBED_MODEL" PREFIX="$PREFIX" node -e \
-    'console.log(JSON.stringify({XDG_CACHE_HOME:process.env.PREFIX+"/xdg-cache",XDG_CONFIG_HOME:process.env.PREFIX+"/xdg-config",QMD_EMBED_MODEL:process.env.QMD_EMBED_MODEL}))')"
+  # Include the Vulkan iGPU pin in the MCP server env so the warm MCP process also stays on the iGPU.
+  envjson="$(QMD_EMBED_MODEL="$QMD_EMBED_MODEL" PREFIX="$PREFIX" VK_ICD_PIN="${VK_ICD_PIN:-}" node -e \
+    'const e={XDG_CACHE_HOME:process.env.PREFIX+"/xdg-cache",XDG_CONFIG_HOME:process.env.PREFIX+"/xdg-config",QMD_EMBED_MODEL:process.env.QMD_EMBED_MODEL}; if(process.env.VK_ICD_PIN){e.VK_ICD_FILENAMES=process.env.VK_ICD_PIN;e.VK_DRIVER_FILES=process.env.VK_ICD_PIN;} console.log(JSON.stringify(e))')"
   run node "$REPO_DIR/lib/jsonedit.js" add-mcp "$CLAUDE_JSON" "qmd" "$QMD_BIN" "$envjson" "200000"
 }

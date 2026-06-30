@@ -21,6 +21,7 @@ export XDG_CACHE_HOME="@@PREFIX@@/xdg-cache"
 export XDG_CONFIG_HOME="@@PREFIX@@/xdg-config"
 export QMD_EMBED_MODEL="@@QMD_EMBED_MODEL@@"
 @@FORCE_CPU_LINE@@
+@@VK_ICD_LINE@@
 
 QMD="@@QMD_BIN@@"
 MODE=fast

@@ -27,6 +27,26 @@ XDG_CACHE_HOME=$PREFIX/xdg-cache XDG_CONFIG_HOME=$PREFIX/xdg-config qmd doctor  
 When `qmd doctor` reports `GPU vulkan; offloading enabled`, you're done — qmd's `auto` device mode
 selects the Vulkan binary; no rebuild.
 
+## Multi-GPU: iGPU + a discrete card (pinning) ⚠️
+
+If a discrete GPU (e.g. an NVIDIA card with its Vulkan ICD installed) co-exists with the iGPU, the Vulkan
+loader enumerates **both**, and node-llama-cpp's `device: auto` **prefers the discrete card** (more VRAM).
+That silently moves qmd's embed/rerank onto the discrete GPU — often undesirable when the discrete card is
+reserved for something else (e.g. a llama.cpp inference server).
+
+To keep qmd on the iGPU, pin the Vulkan loader to the iGPU's ICD:
+```bash
+# one card visible to qmd only — process-scoped, nothing else affected
+export VK_ICD_FILENAMES=/usr/share/vulkan/icd.d/intel_icd.json   # or radeon_icd.json for AMD
+export VK_DRIVER_FILES=/usr/share/vulkan/icd.d/intel_icd.json    # newer loaders
+qmd doctor   # expect ONLY the iGPU under "devices:"
+```
+`install.sh --igpu` does this for you: it forces the integrated GPU and writes the `VK_ICD_FILENAMES`/
+`VK_DRIVER_FILES` pin into the generated scripts **and** the qmd MCP-server env. The installer also
+**auto-pins** whenever it enables an iGPU and detects a discrete NVIDIA ICD alongside it. (`QMD_LLAMA_GPU`
+selects the *backend* — vulkan/cuda — not the *device*, so it can't do this; `--no-gpu`/`QMD_FORCE_CPU`
+only force CPU.)
+
 ## NVIDIA — CUDA via node-llama-cpp  ⚠️ implemented, untested here
 
 The reference host has no NVIDIA GPU, so this path is implemented from docs but unverified. With the
