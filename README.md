@@ -76,6 +76,20 @@ Useful flags:
  models: Qwen3-Embedding-0.6B · qmd-query-expansion-1.7B · Qwen3-Reranker-0.6B  (local GGUF, CPU/GPU)
 ```
 
+On the mairp host there is also a **shared, always-on, writable** gateway layer that fans this same
+qmd out to *every* coding harness (Claude/bebop, pi, OpenClaw, CLIs):
+
+```
+ any agent (MCP)   ──► qmd-gateway.service ──► mcp-proxy SSE :8190 ──► one warm `qmd mcp`
+ pi / CLI (bash)   ──► recall.sh (read) ────────────────────────────► shared qmd-shared index
+ any agent (write) ──► qmd-remember.sh ──► /root/fleet-memory/** ──► reindex ──► fleet-ops (RW)
+```
+
+The shared index adds a writable `fleet-ops` collection (cross-agent memory) alongside read-only
+shares of Claude + OpenClaw memory. See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md#shared-fleet-gateway-multi-agent-on-mairp)
+and `/root/qmd-gateway/README.md` for the attach matrix. This repo remains the source of the
+recall/reindex logic both layers use.
+
 ## Benchmark & vector-space visualization
 
 The [`bench/`](bench/) harness measures retrieval quality (recall@k / MRR / F1 / latency) across

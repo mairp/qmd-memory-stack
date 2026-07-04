@@ -81,3 +81,25 @@ context. Per-prompt injected recall lands *after* the cached prefix, so it doesn
   by replacing `/` with `-`. The installer derives it from `$PWD` (override with `--memory-dir`).
 - All JSON edits use `node` (no `jq` dependency) and are idempotent (re-running won't duplicate hooks or
   MCP entries). GPU enablement is fail-open: if it can't be verified, the stack runs on CPU.
+
+## Shared fleet gateway (multi-agent, on mairp)
+
+The per-session model above gives *Claude Code* its own warm-per-session stdio `qmd mcp`. On the
+mairp host a second, complementary layer makes one qmd index **shared, always-on, and writable**
+across *every* coding harness — Claude/bebop, `pi`, OpenClaw, and third-party CLIs. It does not
+replace the per-session setup; agents opt in.
+
+- **One warm process, shared.** `qmd-gateway.service` keeps a single `qmd mcp` alive behind an
+  `mcp-proxy` SSE bridge on `:8190` (loopback + wg0 only). Instead of N cold stdio spawns, every
+  agent queries the same warm index. Config: `/root/qmd-shared/xdg-config/qmd/index.yml`.
+- **Writable cross-agent memory.** A new `fleet-ops` collection (`/root/fleet-memory/**`) is
+  **read/write** — any agent persists a fact with `qmd-remember.sh`, and all agents recall it.
+  The `claude-memory-*` and `openclaw-memory-*` collections remain one-way read shares here.
+- **Attach paths differ by client.** MCP clients (Claude/bebop) point their `qmd` MCP entry at
+  `:8190/sse`. Clients without a built-in MCP client (`pi`, generic CLIs) use the bash path:
+  `recall.sh` (read) + `qmd-remember.sh` (write), wired via a `qmd-recall` skill.
+- **Recall reuses this repo's logic.** `recall.sh` is `claude-recall.sh` generalized to the shared
+  XDG; the vec-only `deep` default follows the benchmark verdict (vector beats hybrid+rerank here).
+
+Full details and the attach matrix live in `/root/qmd-gateway/README.md`. This repo remains the
+source of the recall/reindex script logic and the install/hook wiring both layers build on.
