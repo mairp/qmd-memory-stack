@@ -51,9 +51,9 @@ Useful flags:
 |---|---|---|
 | **OS** | Debian/Ubuntu (apt), Fedora (dnf), Arch (pacman), openSUSE (zypper) | same |
 | **Intel iGPU (Arc/Xe)** | ✅ | ✅ Vulkan (Mesa ANV) — tested |
-| **NVIDIA** | ✅ | ⚠️ CUDA via node-llama-cpp — implemented, **untested**. Also visible to Vulkan once its ICD is installed |
+| **NVIDIA** | ✅ | ⚠️ CUDA via node-llama-cpp — implemented; on the reference host the NVIDIA card (RTX 3090) is reserved for inference and qmd is pinned *off* it, so CUDA-for-qmd stays unverified by choice. Also visible to Vulkan once its ICD is installed |
 | **AMD** | ✅ | ✅ Vulkan (Mesa RADV) — best-effort |
-| **iGPU + discrete card** | ✅ | ✅ pin qmd to the iGPU with `--igpu` (auto-pins if a discrete NVIDIA ICD is present) — see [docs/GPU-VULKAN.md](docs/GPU-VULKAN.md) |
+| **iGPU + discrete card** | ✅ | ✅ **tested** — pin qmd to the iGPU with `--igpu` (auto-pins if a discrete NVIDIA ICD is present). Live on the reference host: Intel Arc iGPU + RTX 3090 eGPU, qmd stays on the Arc — see [docs/GPU-VULKAN.md](docs/GPU-VULKAN.md) |
 | **CPU-only** | ✅ | n/a (`QMD_FORCE_CPU=1`) |
 
 ## Docs

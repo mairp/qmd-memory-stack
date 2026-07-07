@@ -27,12 +27,19 @@ XDG_CACHE_HOME=$PREFIX/xdg-cache XDG_CONFIG_HOME=$PREFIX/xdg-config qmd doctor  
 When `qmd doctor` reports `GPU vulkan; offloading enabled`, you're done — qmd's `auto` device mode
 selects the Vulkan binary; no rebuild.
 
-## Multi-GPU: iGPU + a discrete card (pinning) ⚠️
+## Multi-GPU: iGPU + a discrete card (pinning) ✅ tested — production config on the reference host
 
 If a discrete GPU (e.g. an NVIDIA card with its Vulkan ICD installed) co-exists with the iGPU, the Vulkan
 loader enumerates **both**, and node-llama-cpp's `device: auto` **prefers the discrete card** (more VRAM).
 That silently moves qmd's embed/rerank onto the discrete GPU — often undesirable when the discrete card is
 reserved for something else (e.g. a llama.cpp inference server).
+
+This is exactly the reference host's layout today: an Intel **Arc (Xe-LPG)** iGPU alongside a discrete
+**NVIDIA RTX 3090** (eGPU over Thunderbolt 4). The 3090 is reserved for the fleet's `llama-swap`
+inference server (dual Qwen3.6 models, host `:8081`), so qmd must **not** grab it. `install.sh --igpu`
+pins qmd's Vulkan loader to the iGPU ICD; verified live — the qmd MCP entry in `~/.claude.json` carries
+`VK_ICD_FILENAMES`/`VK_DRIVER_FILES` = `intel_icd.json`, keeping every embed/rerank on the Arc iGPU while
+the 3090 stays dedicated to inference (and free to be powered down/hot-detached without touching qmd).
 
 To keep qmd on the iGPU, pin the Vulkan loader to the iGPU's ICD:
 ```bash
@@ -47,13 +54,22 @@ qmd doctor   # expect ONLY the iGPU under "devices:"
 selects the *backend* — vulkan/cuda — not the *device*, so it can't do this; `--no-gpu`/`QMD_FORCE_CPU`
 only force CPU.)
 
-## NVIDIA — CUDA via node-llama-cpp  ⚠️ implemented, untested here
+## NVIDIA — CUDA via node-llama-cpp  ⚠️ implemented; not used for qmd on the reference host
 
-The reference host has no NVIDIA GPU, so this path is implemented from docs but unverified. With the
-NVIDIA driver + CUDA runtime installed and `nvidia-smi` working, `node-llama-cpp`'s CUDA prebuilt should
-be selected automatically. If `qmd doctor` still says CPU, consult the
+The reference host now *does* have an NVIDIA GPU (RTX 3090 eGPU), but qmd deliberately does **not** run
+on it — the card is reserved for inference and qmd is pinned to the Intel iGPU (see the pinning section
+above). So the CUDA-for-qmd path remains unverified *here*, by choice, not for lack of hardware.
+
+The path itself is implemented: with the NVIDIA driver + CUDA runtime installed and `nvidia-smi` working,
+`node-llama-cpp`'s CUDA prebuilt is selected automatically by qmd's `auto` device mode. On a box where you
+*want* qmd on the NVIDIA card, simply don't pass `--igpu` (and remove any `VK_ICD_FILENAMES` pin). If
+`qmd doctor` still says CPU, consult the
 [node-llama-cpp CUDA guide](https://node-llama-cpp.withcat.ai/guide/CUDA). `install.sh` detects NVIDIA
 and reports status but does not install the proprietary driver for you.
+
+> Note: two different backends are in play on this host. qmd's recall models run on **Vulkan → the Intel
+> iGPU**. The separate `llama-swap` inference server runs on **CUDA → the RTX 3090**. They don't share a
+> GPU; the pin is what keeps them apart.
 
 ## AMD — Vulkan via Mesa RADV  (best-effort)
 
@@ -71,7 +87,8 @@ Integrated GPUs have **no dedicated VRAM** — they use system RAM. What the too
   **freed when that process exits**. Idle ⇒ ~0.
 
 Implication: keeping a model **warm** (a persistent process) trades a few GB of resident RAM for skipping
-the per-call load — cheap when you have tens of GB free. A discrete GPU instead has fixed VRAM and far
+the per-call load — cheap when you have tens of GB free. A discrete GPU instead has fixed VRAM (e.g. the
+reference host's RTX 3090 = 24 GB) and far
 higher bandwidth (so much bigger token-gen speedups), but caps model size at its VRAM; an iGPU with lots
 of system RAM can load models far larger than any consumer discrete card, just slower.
 

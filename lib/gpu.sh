@@ -98,9 +98,11 @@ _gpu_amd_vulkan() {
 }
 
 _gpu_nvidia_cuda() {
-  # UNTESTED on this reference host (Intel-only). node-llama-cpp ships a CUDA prebuilt; with the
-  # NVIDIA driver + CUDA runtime present, qmd's auto device mode should select it.
-  log "NVIDIA GPU → relying on node-llama-cpp CUDA backend (UNTESTED path)"
+  # CUDA-for-qmd is unverified on the reference host by CHOICE, not for lack of hardware: the box has an
+  # RTX 3090 (eGPU) but it's reserved for inference, so qmd is pinned to the Intel iGPU (see --igpu) and
+  # never reaches this branch. node-llama-cpp ships a CUDA prebuilt; with the NVIDIA driver + CUDA runtime
+  # present, qmd's auto device mode should select it on a box where you DO want qmd on the NVIDIA card.
+  log "NVIDIA GPU → relying on node-llama-cpp CUDA backend (unverified for qmd here; card is inference-reserved)"
   if command -v nvidia-smi >/dev/null 2>&1 && nvidia-smi >/dev/null 2>&1; then
     ok "nvidia-smi OK; qmd should auto-select CUDA. If not, see node-llama-cpp CUDA docs."
     GPU_ENABLED=1
