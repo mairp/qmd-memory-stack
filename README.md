@@ -107,5 +107,5 @@ miss):
 
 ## License
 
-MIT — see [LICENSE](LICENSE). No secrets or host-specific credentials are included; configure via flags
+Apache-2.0 — see [LICENSE](LICENSE). No secrets or host-specific credentials are included; configure via flags
 or a local `.env` (see [.env.example](.env.example)).
